@@ -76,11 +76,33 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}
 .prose a{color:var(--green-dark)}
 @media(max-width:640px){.story{padding:16px}.faq,.prose{padding:20px}}
 </style>
+<style>
+:root{--brand:#003399;--brand-ink:#ffffff;--brand-text:#3d7eff}
+body.bankpage{--card:#1b211a;--line:#2e382c;--muted:#9aa79c;--tint:#0f130e;--ink:#e9efe7;background:#0f130e}
+body.bankpage header.site{background:rgba(15,19,14,.92)}
+body.bankpage .takeaway,body.bankpage .brief,body.bankpage .story p.sec,body.bankpage .notice,body.bankpage .answer,body.bankpage .faq p,body.bankpage .prose p,body.bankpage .prose li{color:#c6d0c2}
+.bankhero{background:var(--brand);border-radius:20px;padding:22px 24px;margin:4px 0 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.banklogo{background:#fff;border-radius:12px;padding:10px 16px;display:inline-flex;align-items:center;flex:none}
+.banklogo img{height:44px;width:auto;max-width:230px;object-fit:contain;display:block}
+.banklogo.onbrand{background:transparent;padding:2px 0}
+.banklogo.wordmark{background:transparent;padding:0;font-weight:900;font-size:clamp(24px,3.4vw,34px);color:var(--brand-ink);letter-spacing:-.02em}
+.bankhero-id h1{color:var(--brand-ink)}
+.bankhero-id .meta{color:var(--brand-ink);opacity:.8;margin-top:5px}
+body.bankpage h2.seg::before{background:var(--brand-text)}
+body.bankpage .chip b{color:var(--brand-text)}
+body.bankpage .jumpnav a{color:var(--brand-text)}
+body.bankpage .crumbs a{color:var(--brand-text)}
+body.bankpage .src a{color:var(--brand-text)}
+body.bankpage .ddate{color:var(--brand-text);background:color-mix(in srgb,var(--brand) 18%,transparent)}
+body.bankpage .pagenav a.primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+body.bankpage .pagenav a:hover{border-color:var(--brand-text)}
+@media(max-width:640px){.bankhero{padding:16px;gap:14px}.banklogo img{height:36px;max-width:180px}}
+</style>
 </head>
-<body>
+<body class="bankpage">
 <header class="site"><div class="header-in"><a class="wordmark" href="index.html">Banking on <span>AI</span></a><span class="byline">By Deepanjan Guha</span></div></header>
 <main class="wrap">
-<nav class="crumbs"><a href="index.html">Banking on AI</a> &rsaquo; <a href="index.html">Banks</a> &rsaquo; Svenska Handelsbanken</nav><h1>Svenska Handelsbanken</h1><p class="meta">Rank #90 of the world&rsquo;s top 100 pure banks &middot; Sweden &middot; Market value US$30.78bn (as of 25 Nov 2026)</p><div class="notice">Banking on AI has not tracked an AI deployment it could trace to a reputable source for this bank yet. Every bank on this list has been researched; where no deployment could be traced to a reputable source, this page says so rather than filling the gap. Banking on AI is refreshed monthly. Last checked: December 2026.</div><nav class="pagenav"><a class="primary" href="index.html#bank=svenska-handelsbanken">Open in the interactive dashboard</a><a href="bank-bank-leumi.html">#89 Bank Leumi</a><a href="bank-m-t-bank.html">#91 M&amp;T Bank</a><a href="index.html">All 100 banks</a></nav>
+<nav class="crumbs"><a href="index.html">Banking on AI</a> &rsaquo; <a href="index.html">Banks</a> &rsaquo; Svenska Handelsbanken</nav><div class="bankhero"><span class="banklogo"><img src="logos/svenska-handelsbanken.svg" alt="Svenska Handelsbanken logo"></span><div class="bankhero-id"><h1>Svenska Handelsbanken</h1><p class="meta">Rank #90 of the world&rsquo;s top 100 pure banks &middot; Sweden &middot; Market value US$30.78bn (as of 25 Nov 2026)</p></div></div><div class="notice">Banking on AI has not tracked an AI deployment it could trace to a reputable source for this bank yet. Every bank on this list has been researched; where no deployment could be traced to a reputable source, this page says so rather than filling the gap. Banking on AI is refreshed monthly. Last checked: December 2026.</div><nav class="pagenav"><a class="primary" href="index.html#bank=svenska-handelsbanken">Open in the interactive dashboard</a><a href="bank-bank-leumi.html">#89 Bank Leumi</a><a href="bank-m-t-bank.html">#91 M&amp;T Bank</a><a href="index.html">All 100 banks</a></nav>
 </main>
 <footer class="site">Banking on AI &middot; By Deepanjan Guha &middot; Data as of 3 December 2026 &middot; <a href="about.html">About &amp; methodology</a> &middot; <a href="whats-new.html">What&rsquo;s new</a></footer>
 </body>
