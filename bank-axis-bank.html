@@ -16,26 +16,119 @@
 <meta name="twitter:title" content="Axis Bank AI strategy and deployments — Banking on AI">
 <meta name="twitter:description" content="How Axis Bank is using AI: 3 AI, machine learning and agentic AI deployments, strongest in Enterprise-wide, explained in plain language with the source for every claim. Banking on AI.">
 <meta name="twitter:image" content="https://bankingonai.deepanjanguha.work/og-cover.jpg">
-<meta name="theme-color" content="#163300">
+<meta name="theme-color" content="#0f130e">
+<script>(function(){var t='dark';var C={dark:"#0f130e",light:"#163300",blue:"#0a2f5c"};try{var s=localStorage.getItem('atlas-theme');if(s&&C[s])t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',C[t]);})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Banking on AI", "item": "https://bankingonai.deepanjanguha.work/"}, {"@type": "ListItem", "position": 2, "name": "Banks", "item": "https://bankingonai.deepanjanguha.work/"}, {"@type": "ListItem", "position": 3, "name": "Axis Bank", "item": "https://bankingonai.deepanjanguha.work/bank-axis-bank.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#163300;--green:#9fe870;--green-dark:#2ead4b;--tint:#f2f5f0;--card:#fff;--muted:#5d7079;--line:#e3eae0;--radius:24px}
+:root{
+  --ink:#e9efe7;
+  --green:#9fe870;
+  --green-dark:#7fd45e;
+  --tint:#0f130e;
+  --card:#1b211a;
+  --muted:#9aa79c;
+  --line:#2e382c;
+  --header-bg:rgba(15,19,14,.92);
+  --body2:#c6d0c2;
+  --soft:#24351f;
+  --soft2:#22301f;
+  --notice-line:#41523d;
+  --on-accent:#131f0c;
+  --st-live-c:#8fe388;
+  --st-live-bg:#1d3018;
+  --st-roll-c:#eec25e;
+  --st-roll-bg:#332a10;
+  --st-ann-c:#a7b3a8;
+  --st-ann-bg:#262d24;
+  --radius:24px;
+}
+html[data-theme="dark"]{
+  --ink:#e9efe7;
+  --green:#9fe870;
+  --green-dark:#7fd45e;
+  --tint:#0f130e;
+  --card:#1b211a;
+  --muted:#9aa79c;
+  --line:#2e382c;
+  --header-bg:rgba(15,19,14,.92);
+  --body2:#c6d0c2;
+  --soft:#24351f;
+  --soft2:#22301f;
+  --notice-line:#41523d;
+  --on-accent:#131f0c;
+  --st-live-c:#8fe388;
+  --st-live-bg:#1d3018;
+  --st-roll-c:#eec25e;
+  --st-roll-bg:#332a10;
+  --st-ann-c:#a7b3a8;
+  --st-ann-bg:#262d24;
+  --radius:24px;
+}
+html[data-theme="light"]{
+  --ink:#163300;
+  --green:#9fe870;
+  --green-dark:#2ead4b;
+  --tint:#f2f5f0;
+  --card:#ffffff;
+  --muted:#5d7079;
+  --line:#e3eae0;
+  --header-bg:rgba(242,245,240,.92);
+  --body2:#33413a;
+  --soft:#eaf7e9;
+  --soft2:#eef4e6;
+  --notice-line:#b9cbb2;
+  --on-accent:#163300;
+  --st-live-c:#145c1e;
+  --st-live-bg:#dff3da;
+  --st-roll-c:#7a4d00;
+  --st-roll-bg:#fdf0d3;
+  --st-ann-c:#5d7079;
+  --st-ann-bg:#eef1ee;
+  --radius:24px;
+}
+html[data-theme="blue"]{
+  --ink:#0a2f5c;
+  --green:#7ab8ff;
+  --green-dark:#0f5fc0;
+  --tint:#edf2f8;
+  --card:#ffffff;
+  --muted:#5a6d82;
+  --line:#d5e0ec;
+  --header-bg:rgba(237,242,248,.92);
+  --body2:#33475e;
+  --soft:#e2edfb;
+  --soft2:#e8f0f9;
+  --notice-line:#aec6df;
+  --on-accent:#0a2f5c;
+  --st-live-c:#14632e;
+  --st-live-bg:#e0f1e2;
+  --st-roll-c:#7a4d00;
+  --st-roll-bg:#fdf0d3;
+  --st-ann-c:#51606f;
+  --st-ann-bg:#edf1f5;
+  --radius:24px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--tint);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
 .wrap{max-width:980px;margin:0 auto;padding:0 24px}
-header.site{position:sticky;top:0;z-index:40;background:rgba(242,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site{position:sticky;top:0;z-index:40;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:980px;margin:0 auto;padding:0 24px}
 .wordmark{font-weight:900;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .wordmark span{color:var(--green-dark)}
 .byline{font-size:13px;font-weight:600;color:var(--muted)}
+.themeswitch{display:inline-flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.themeswitch button{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 11px;cursor:pointer}
+.themeswitch button:hover{color:var(--ink)}
+.themeswitch button.active{background:var(--green);color:var(--on-accent)}
+.themeswitch button.active:hover{color:var(--on-accent)}
 .crumbs{font-size:13.5px;font-weight:600;color:var(--muted);margin:22px 0 10px}
 .crumbs a{color:var(--green-dark);text-decoration:none}
 h1{font-size:clamp(28px,4.4vw,44px);font-weight:900;line-height:1.1;letter-spacing:-.03em}
 .meta{color:var(--muted);font-weight:600;font-size:15px;margin-top:8px}
-.answer{font-size:17px;color:#33413a;margin:16px 0 4px;max-width:760px}
-.takeaway{margin:10px 0 2px;font-size:15.5px;color:#33413a}
+.answer{font-size:17px;color:var(--body2);margin:16px 0 4px;max-width:760px}
+.takeaway{margin:10px 0 2px;font-size:15.5px;color:var(--body2)}
 .note{color:var(--muted);font-size:13.5px;margin-top:4px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
 .chip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 15px;font-size:13.5px;font-weight:700}
@@ -46,22 +139,22 @@ h2.seg::before{content:"";width:10px;height:10px;border-radius:3px;background:va
 .story h3{font-size:16.5px;font-weight:800;line-height:1.35;margin-top:6px}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .bdg{font-size:11.5px;font-weight:800;border-radius:999px;padding:2.5px 10px;letter-spacing:.01em}
-.st-live{background:#e2f5d9;color:#1e6b1e}.st-rolling{background:#fdf0d3;color:#8a5a00}.st-announced{background:#e8ecef;color:#4a5a63}
-.bdg.seg{background:#eef3ec;color:#33413a}.bdg.new{background:var(--green);color:var(--ink)}
-.ddate{display:inline-block;margin-top:7px;font-size:12px;font-weight:700;color:var(--green-dark);background:#eaf7e9;border-radius:999px;padding:2px 9px}
-.brief{margin-top:9px;font-size:15px;color:#33413a}
+.st-live{background:var(--st-live-bg);color:var(--st-live-c)}.st-rolling{background:var(--st-roll-bg);color:var(--st-roll-c)}.st-announced{background:var(--st-ann-bg);color:var(--st-ann-c)}
+.bdg.seg{background:var(--soft2);color:var(--body2)}.bdg.new{background:var(--green);color:var(--ink)}
+.ddate{display:inline-block;margin-top:7px;font-size:12px;font-weight:700;color:var(--green-dark);background:var(--soft);border-radius:999px;padding:2px 9px}
+.brief{margin-top:9px;font-size:15px;color:var(--body2)}
 .story h4{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:14px 0 3px}
-.story p.sec{font-size:14.5px;color:#33413a}
+.story p.sec{font-size:14.5px;color:var(--body2)}
 .src{margin-top:12px;font-size:12.5px;color:var(--muted);font-weight:600}
 .src a{color:var(--green-dark)}
-.notice{background:var(--card);border:1px dashed #b9cbb2;border-radius:var(--radius);padding:24px 26px;margin:20px 0 6px;font-size:15.5px;color:#33413a}
+.notice{background:var(--card);border:1px dashed var(--notice-line);border-radius:var(--radius);padding:24px 26px;margin:20px 0 6px;font-size:15.5px;color:var(--body2)}
 .jumpnav{font-size:13.5px;color:var(--muted);margin:14px 0 4px;line-height:2}
 .jumpnav a{color:var(--green-dark);font-weight:600;text-decoration:none;white-space:nowrap}
 .jumpnav a:hover{text-decoration:underline}
 .faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;margin:26px 0 6px}
 .faq h2{font-size:19px;font-weight:900;margin-bottom:8px}
 .faq h3{font-size:15px;font-weight:800;margin-top:14px}
-.faq p{font-size:14.5px;color:#33413a;margin-top:3px}
+.faq p{font-size:14.5px;color:var(--body2);margin-top:3px}
 .pagenav{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 6px}
 .pagenav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 17px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
 .pagenav a:hover{border-color:var(--green-dark)}
@@ -70,17 +163,14 @@ footer.site{padding:30px 0 44px;color:var(--muted);font-size:13.5px;font-weight:
 footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}
 .prose{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 32px;margin:20px 0 6px}
 .prose h2{font-size:19px;font-weight:900;margin:20px 0 6px}.prose h2:first-child{margin-top:0}
-.prose p{font-size:15px;color:#33413a;margin-top:6px}
-.prose ul{margin:8px 0 0 20px;font-size:15px;color:#33413a}
+.prose p{font-size:15px;color:var(--body2);margin-top:6px}
+.prose ul{margin:8px 0 0 20px;font-size:15px;color:var(--body2)}
 .prose li{margin-top:4px}
 .prose a{color:var(--green-dark)}
-@media(max-width:640px){.story{padding:16px}.faq,.prose{padding:20px}}
+@media(max-width:640px){.story{padding:16px}.faq,.prose{padding:20px}.byline{display:none}.themeswitch button{padding:4px 8px;font-size:11.5px}}
 </style>
 <style>
 :root{--brand:#800000;--brand-ink:#ffffff;--brand-text:#ff3d3d}
-body.bankpage{--card:#1b211a;--line:#2e382c;--muted:#9aa79c;--tint:#0f130e;--ink:#e9efe7;background:#0f130e}
-body.bankpage header.site{background:rgba(15,19,14,.92)}
-body.bankpage .takeaway,body.bankpage .brief,body.bankpage .story p.sec,body.bankpage .notice,body.bankpage .answer,body.bankpage .faq p,body.bankpage .prose p,body.bankpage .prose li{color:#c6d0c2}
 .bankhero{background:var(--brand);border-radius:20px;padding:22px 24px;margin:4px 0 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .banklogo{background:#fff;border-radius:12px;padding:10px 16px;display:inline-flex;align-items:center;flex:none}
 .banklogo img{height:44px;width:auto;max-width:230px;object-fit:contain;display:block}
@@ -100,10 +190,11 @@ body.bankpage .pagenav a:hover{border-color:var(--brand-text)}
 </style>
 </head>
 <body class="bankpage">
-<header class="site"><div class="header-in"><a class="wordmark" href="index.html">Banking on <span>AI</span></a><span class="byline">By Deepanjan Guha</span></div></header>
+<header class="site"><div class="header-in"><a class="wordmark" href="index.html">Banking on <span>AI</span></a><div class="themeswitch" role="group" aria-label="Colour theme"><button type="button" data-set-theme="dark">Dark</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="blue">Blue</button></div><span class="byline">By Deepanjan Guha</span></div></header>
 <main class="wrap">
 <nav class="crumbs"><a href="index.html">Banking on AI</a> &rsaquo; <a href="index.html">Banks</a> &rsaquo; Axis Bank</nav><div class="bankhero"><span class="banklogo"><img src="logos/axis-bank.svg" alt="Axis Bank logo"></span><div class="bankhero-id"><h1>Axis Bank</h1><p class="meta">Rank #66 of the world&rsquo;s top 100 pure banks &middot; India &middot; Market value US$47.92bn (as of 25 Nov 2026)</p></div></div><p class="takeaway"><b>3 deployments tracked</b> &middot; strongest in <b>Enterprise-wide</b> (2) &middot; latest: <b>November 2026</b></p><p class="note">Coverage depth reflects public disclosure, not total AI activity.</p><div class="chips"><span class="chip"><b>3</b> deployments tracked</span><span class="chip"><b>3</b> live</span><span class="chip"><b>3</b> with a measured result</span><span class="chip"><b>2</b> segments</span></div><nav class="jumpnav">Jump to: <a href="#seg-contact-centre">Contact Centre (1)</a> &middot; <a href="#seg-enterprise-wide">Enterprise-wide (2)</a></nav><h2 class="seg" id="seg-contact-centre">Contact Centre</h2><article class="story" id="story-axis-bank--ai-voice-bots-in-collections-and-sales-calls"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Contact Centre</span></div><h3>AI voice bots in collections and sales calls</h3><span class="ddate">Announced November 2026</span><p class="brief">AI voice bots now handle most collection calls, and millions of sales calls. Routine calls are resolved by bots, leaving human agents for the harder cases.</p><h4>What it is</h4><p class="sec">The figures come from the bank&#x27;s investor presentation for the September 2026 quarter, filed on 17 October 2026. They cover AI bots working in debt collections and in outbound sales calling.</p><h4>How it works</h4><p class="sec">The bots speak with customers on collection calls and work to resolve each call without a human agent. The bank also runs AI-led sales calls at scale.</p><h4>Technology used</h4><p class="sec">AI voice bots (the bank&#x27;s Voice AI capability); the vendor is not named in the source.</p><h4>Benefit reported (Measured result)</h4><p class="sec">The bank reported that AI bots handled nearly 60% of collection calls in the September 2026 quarter, with a call-resolution rate of about 50%, and that it had made more than 2.5 million AI-led sales calls (as reported in the source).</p><p class="src">Source (Independent reporting): <a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-report-10-50-gains-in-productivity-turnaround-time-and-costs-from-ai-led-initiatives/printarticle/135434677.cms" rel="noopener" target="_blank">Banks report 10-50% gains in productivity, turnaround time and costs from AI-led initiatives&quot; (The Economic Times, 1 November 2026)</a></p></article><h2 class="seg" id="seg-enterprise-wide">Enterprise-wide</h2><article class="story" id="story-axis-bank--adi-axis-deep-intelligence-employee-assistant"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Enterprise-wide</span></div><h3>ADI — Axis Deep Intelligence employee assistant</h3><span class="ddate">Announced June 2026</span><p class="brief">ADI is Axis Bank&#x27;s generative AI assistant for employees, trained on the bank&#x27;s policies and public website. Branch and head-office staff can get answers on products and processes without passing queries up the line.</p><h4>What it is</h4><p class="sec">ADI (Axis Deep Intelligence) is described in the bank&#x27;s Integrated Annual Report 2025-26. It supports more than 84,000 employees.</p><h4>How it works</h4><p class="sec">Staff ask ADI questions in plain language and receive answers drawn from the bank&#x27;s internal policy documents and its public website. It is used most heavily for branch-level queries.</p><h4>Technology used</h4><p class="sec">Generative AI (the bank&#x27;s ADI assistant); the underlying model is not named in the source.</p><h4>Benefit reported (Measured result)</h4><p class="sec">The annual report said ADI resolves more than 81% of branch-level queries, with about 35,000 monthly users handling around 2.8 lakh (280,000) queries a month.</p><p class="src">Source (Bank announcement): <a href="https://www.axis.bank.in/annual-reports/2025-2026/pdf/Message" rel="noopener" target="_blank">Integrated Annual Report 2025-26&quot; (Axis Bank, June 2026)</a></p></article><article class="story" id="story-axis-bank--axiom-ai-operating-model-and-zero-ops-document-processing"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Enterprise-wide</span></div><h3>AXIOM AI operating model and &quot;Zero Ops&quot; document processing</h3><span class="ddate">Announced April 2026</span><p class="brief">AI work sits under one operating model, AXIOM, with shared platforms for documents, voice and knowledge. The same AI platforms are reused across the bank instead of each team building its own.</p><h4>What it is</h4><p class="sec">AXIOM was introduced with the bank&#x27;s FY26 results in April 2026. Its reusable platforms include VisionXtract for document processing, Voice AI, Knowledge AI and RM Copilot for relationship managers; the bank also reported ISO/IEC 42001 certification for its AI management system.</p><h4>How it works</h4><p class="sec">Under the bank&#x27;s &quot;Zero Ops&quot; approach, documents flow through VisionXtract and are processed automatically unless they need a human check. The FY26 annual report recorded more than 115 million AI-led document services and more than 50 credit models.</p><h4>Technology used</h4><p class="sec">Axis Bank&#x27;s VisionXtract document AI, Voice AI, Knowledge AI and RM Copilot platforms, under the AXIOM operating model.</p><h4>Benefit reported (Measured result)</h4><p class="sec">The bank said 80–90% of documents under Zero Ops need no human touch (bank comments reported by Financial Express).</p><p class="src">Source (Independent reporting): <a href="https://www.financialexpressb2b.com/futech/features/how-axis-bank-is-using-ai-to-improve-productivity-while-keeping-ai-spend-within-its-technology-budget-12110051" rel="noopener" target="_blank">How Axis Bank is using AI to improve productivity while keeping AI spend within its technology budget&quot; (Financial Express)</a> &middot; <a href="https://www.axis.bank.in/annual-reports/2025-2026/pdf/Message" rel="noopener" target="_blank">Second source</a></p></article><nav class="pagenav"><a class="primary" href="index.html#bank=axis-bank">Open in the interactive dashboard</a><a href="bank-societe-generale.html">#65 Société Générale</a><a href="bank-erste-group-bank.html">#67 Erste Group Bank</a><a href="index.html">All 100 banks</a></nav>
 </main>
-<footer class="site">Banking on AI &middot; By Deepanjan Guha &middot; Data as of 3 December 2026 &middot; <a href="about.html">About &amp; methodology</a> &middot; <a href="whats-new.html">What&rsquo;s new</a></footer>
+<footer class="site">Banking on AI &middot; By Deepanjan Guha &middot; Data as of 3 December 2026 &middot; <a href="about.html">How this atlas is built</a> &middot; <a href="whats-new.html">What&rsquo;s new</a></footer>
+<script>(function(){var C={dark:"#0f130e",light:"#163300",blue:"#0a2f5c"};function sync(){var cur=document.documentElement.getAttribute('data-theme')||'dark';document.querySelectorAll('[data-set-theme]').forEach(function(b){var on=b.getAttribute('data-set-theme')===cur;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});}document.querySelectorAll('[data-set-theme]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-set-theme');document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('atlas-theme',t);}catch(e){}var m=document.querySelector('meta[name="theme-color"]');if(m&&C[t])m.setAttribute('content',C[t]);sync();});});sync();})();</script>
 </body>
 </html>
