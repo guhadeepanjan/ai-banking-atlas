@@ -73,6 +73,9 @@ header.site{position:sticky;top:0;z-index:40;background:rgba(242,245,240,.92);ba
 .panel .vs{align-self:end;text-align:center;font-weight:800;color:var(--muted);padding-bottom:14px;display:none}
 .pdfbtn{margin-top:14px;font:inherit;font-size:14.5px;font-weight:700;color:var(--ink);background:var(--green);border:none;border-radius:999px;padding:10px 20px;cursor:pointer}
 .pdfbtn:hover{background:#8be060}
+#aboutBtn{display:none}
+.inpanel{display:none}
+.t-short{display:none}
 .bankhead{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:22px 0 4px}
 .rankbadge{background:var(--ink);color:#fff;font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px}
 .bankhead h2{font-size:clamp(26px,3.6vw,38px);font-weight:900;letter-spacing:-.025em}
@@ -169,12 +172,65 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}foote
   .stat{min-width:calc(50% - 6px)}
   .controls{padding:20px}
 }
+@media (max-width:860px){
+  html,body{height:100%}
+  body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+  .wrap{padding:0 14px}
+  header.site{flex:none}
+  .header-in{height:56px}
+  .wordmark{font-size:18px}
+  .byline{display:none}
+  #aboutBtn{display:inline-flex;align-items:center;font:inherit;font-size:13px;font-weight:700;color:var(--ink);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+  main.wrap{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding-bottom:0;margin:0}
+  .hero{padding:10px 0 0}
+  .hero h1,.hero p,.hero .tagline{display:none}
+  .stats{display:flex;flex-wrap:nowrap;gap:8px;margin:0 0 8px}
+  .stat{flex:1 1 0;min-width:0;padding:8px 10px;border-radius:12px}
+  .stat b{font-size:16px}
+  .stat span{font-size:11px}
+  .stat.hide-m{display:none}
+  #segTilesSection,#latestSection{display:none}
+  .controls{margin:10px 0 0;padding:14px 14px 12px;border-radius:18px;flex:none}
+  .searchrow input{padding:11px 14px}
+  .techchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .techchips::-webkit-scrollbar{display:none}
+  .tabs{flex-wrap:nowrap;margin:12px 0 10px}
+  .tabbtn{flex:1 1 0;min-width:0;padding:8px 4px;font-size:13px;text-align:center;white-space:nowrap}
+  .t-full{display:none}
+  .t-short{display:inline}
+  .panel label{margin-bottom:6px;font-size:11px}
+  .pickrow label{min-height:32px}
+  .pickrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .panel select{font-size:15px;padding:11px 30px 11px 12px}
+  #pdfBtn{display:none}
+  .filterbar{flex-wrap:wrap;overflow-x:visible;margin-top:10px;padding-top:10px;gap:8px 12px}
+  #viewArea{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0 8px}
+  .seg{padding:14px;border-radius:16px}
+  .seg h3{font-size:14px}
+  .depbox{padding:12px;margin-top:10px}
+  .depbox .dtitle{font-size:13.5px}
+  .depbox .dbrief{font-size:13px}
+  .bankhead{margin:12px 0 2px;gap:8px}
+  .bankhead h2{font-size:24px}
+  .bankhead .meta{font-size:13px}
+  .takeaway{font-size:13.5px}
+  .viewtitle{font-size:22px;margin:12px 0 2px}
+  .inpanel{display:inline-block;margin:10px 0 2px}
+  .method,.bankindex,footer.site{display:none}
+  .scoreboard{display:block;overflow-x:auto;white-space:nowrap}
+  .bankindex ul{columns:2}
+  body.about-open .controls,body.about-open #viewArea,body.about-open .hero{display:none}
+  body.about-open .method,body.about-open .bankindex,body.about-open footer.site{display:block}
+  body.about-open main.wrap{overflow-y:auto}
+}
 </style>
 </head>
 <body>
 <header class="site"><div class="wrap header-in">
   <div class="wordmark">Banking on <span>AI</span></div>
   <div class="byline">By Deepanjan Guha</div>
+  <button type="button" id="aboutBtn">About &amp; method</button>
 </div></header>
 
 <main class="wrap">
@@ -185,19 +241,19 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}foote
     <div class="stats">
       <div class="stat"><b>100</b><span>Banks tracked</span></div>
       <div class="stat"><b id="statDeps">321</b><span>Deployments tracked</span></div>
-      <div class="stat"><b>9</b><span>Business segments</span></div>
+      <div class="stat hide-m"><b>9</b><span>Business segments</span></div>
       <div class="stat"><b>Dec 2026</b><span>Last updated</span></div>
     </div>
     <p class="evstrip">Of the 321 deployments, <b>124</b> report a measured result, <b>31</b> state an aim and <b>166</b> state no benefit &mdash; recorded deployment by deployment, never estimated.</p>
   </section>
 
-  <section>
+  <section id="segTilesSection">
     <h2 class="secttl">Browse by segment</h2>
     <p class="secsub">See every bank active in a business area &mdash; across all 100 banks.</p>
     <div class="segtiles" id="segTiles"></div>
   </section>
 
-  <section>
+  <section id="latestSection">
     <h2 class="secttl">Latest deployments</h2>
     <p class="secsub">The most recent deployments tracked across all 100 banks, newest first.</p>
     <div class="latestrow" id="latestRow"></div>
@@ -210,12 +266,14 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}foote
     </div>
     <div class="techchips" id="techChips" aria-label="Browse by technology"></div>
     <div class="tabs" role="tablist">
-      <button type="button" class="tabbtn active" id="tabBank">By bank</button>
-      <button type="button" class="tabbtn" id="tabSegment">By segment</button>
-      <button type="button" class="tabbtn" id="tabCompare">Compare banks</button>
-      <button type="button" class="tabbtn" id="tabMeasured">Measured results</button>
+      <button type="button" class="tabbtn active" id="tabBank"><span class="t-full">By bank</span><span class="t-short">Bank</span></button>
+      <button type="button" class="tabbtn" id="tabSegment"><span class="t-full">By segment</span><span class="t-short">Segment</span></button>
+      <button type="button" class="tabbtn" id="tabCompare"><span class="t-full">Compare banks</span><span class="t-short">Compare</span></button>
+      <button type="button" class="tabbtn" id="tabMeasured"><span class="t-full">Measured results</span><span class="t-short">Measured</span></button>
     </div>
     <div class="panel" id="panelBank">
+      <div class="pickrow">
+        <div>
       <label for="regionSelect">Filter the bank list by region</label>
       <select id="regionSelect" aria-label="Filter banks by region">
         <option value="">All regions</option>
@@ -226,8 +284,12 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}foote
         <option>Latin America</option>
         <option>Africa</option>
       </select>
+        </div>
+        <div>
       <label for="bankSelect">Choose a bank &mdash; world&rsquo;s top 100 by market value</label>
       <select id="bankSelect" aria-label="Choose a bank"></select>
+        </div>
+      </div>
       <button type="button" class="pdfbtn" id="pdfBtn">Download this bank&rsquo;s dashboard (PDF)</button>
     </div>
     <div class="panel" id="panelSegment" hidden>
@@ -380,12 +442,29 @@ function bankHead(bank, deps){
   }
   return h;
 }
+function renderBankPrompt(region){
+  curBank = null;
+  const inRegion = DATA.banks.filter(b => !region || REGION_OF[b.country] === region);
+  const top = inRegion.slice(0, 8);
+  let h = '<h2 class="viewtitle">Choose a bank</h2>' +
+          '<p class="viewsub">Pick one of the world&rsquo;s top 100 banks by market value'
+          + (region ? ' in ' + esc(region) : '') +
+          ' to see its AI deployments &mdash; by segment, in plain language, with the source for every claim.</p>';
+  if (top.length) {
+    h += '<div class="bankchips">' + top.map(b => '<button type="button" class="bankchip" data-goto-bank="' + slug(b.name) + '">#' + b.rank + ' ' + esc(b.name) + ' &rarr;</button>').join('') + '</div>';
+    h += '<p class="emptyline">Or filter by region above and choose from the list.</p>';
+  } else {
+    h += '<div class="notice"><strong>No banks in this region.</strong> Try another region.</div>';
+  }
+  area.innerHTML = h;
+}
 function renderBank(name){
   const bank = DATA.banks.find(b => b.name === name);
   if(!bank) return;
   curBank = name;
   const deps = depsOf(name);
   let h = bankHead(bank, deps);
+  h += '<button type="button" class="pdfbtn inpanel" data-pdf-bank="' + slug(name) + '">Download this bank&rsquo;s dashboard (PDF)</button>';
   if (!deps.length) {
     h += '<div class="notice"><strong>No deployment tracked yet.</strong> This bank has been researched, but no AI deployment could be traced to a credible source for the January 2025 – December 2026 window. Banking on AI is refreshed monthly, so this can change. <b>Last checked: December 2026.</b></div>';
     area.innerHTML = h; return;
@@ -477,10 +556,15 @@ function renderMeasured(){
   });
   area.innerHTML = h;
 }
+function renderComparePrompt(){
+  let h = '<h2 class="viewtitle">Compare two banks</h2>' +
+          '<p class="viewsub">Choose a bank in each list above to compare their AI deployments side by side.</p>';
+  area.innerHTML = h;
+}
 function renderCompare(aName, bName){
   const ba = DATA.banks.find(b => b.name === aName);
   const bb = DATA.banks.find(b => b.name === bName);
-  if(!ba || !bb) return;
+  if(!ba || !bb){ renderComparePrompt(); return; }
   const da = depsOf(aName), db = depsOf(bName);
   let h = '<h2 class="viewtitle">' + esc(aName) + ' vs ' + esc(bName) + '</h2>' +
           '<p class="viewsub"><b>' + da.length + '</b> tracked deployments for ' + esc(aName) + ' &middot; <b>' + db.length + '</b> for ' + esc(bName) + ' &middot; January 2025 – December 2026</p>';
@@ -535,6 +619,14 @@ function showView(v){
   document.getElementById('panelCompare').hidden = v !== 'compare';
 }
 function goBank(name, storyIdx){
+  if (!name) {
+    bankSelect.value = '';
+    curBank = null;
+    showView('bank');
+    renderBankPrompt(regionSelect.value || '');
+    setRoute({});
+    return;
+  }
   bankSelect.value = name;
   showView('bank');
   renderBank(name);
@@ -563,6 +655,7 @@ function applyRoute(){
     const parts = p.compare.split(',');
     const ba = bankBySlug[parts[0]], bb = bankBySlug[parts[1]];
     if (ba && bb) { cmpA.value = ba.name; cmpB.value = bb.name; showView('compare'); renderCompare(ba.name, bb.name); }
+    else { showView('compare'); renderComparePrompt(); }
   } else if (p.segment && segBySlug[p.segment]) {
     segmentSelect.value = segBySlug[p.segment];
     showView('segment'); renderSegment(segBySlug[p.segment]);
@@ -572,9 +665,9 @@ function applyRoute(){
   } else if (p.view === 'measured') {
     showView('measured'); renderMeasured();
   } else {
-    const bank = bankBySlug[p.bank] || DATA.banks[0];
-    bankSelect.value = bank.name;
-    showView('bank'); renderBank(bank.name);
+    const bank = bankBySlug[p.bank];
+    if (bank) { bankSelect.value = bank.name; showView('bank'); renderBank(bank.name); }
+    else { bankSelect.value = ''; showView('bank'); renderBankPrompt(''); }
   }
   if (storyDep) openDep(storyDep, true);
 }
@@ -646,6 +739,10 @@ function fallbackCopy(text){
 const regionSelect = document.getElementById('regionSelect');
 function fillBankSelect(sel, region){
   sel.innerHTML = '';
+  const ph = document.createElement('option');
+  ph.value = '';
+  ph.textContent = 'Select a bank\u2026';
+  sel.appendChild(ph);
   DATA.banks.forEach(b => {
     if (region && REGION_OF[b.country] !== region) return;
     const o = document.createElement('option');
@@ -660,8 +757,6 @@ SEGMENTS.forEach(s => {
   o.value = s; o.textContent = s;
   segmentSelect.appendChild(o);
 });
-cmpA.value = DATA.banks[0].name;
-cmpB.value = DATA.banks[1].name;
 
 /* segment tiles */
 (function(){
@@ -712,15 +807,19 @@ document.addEventListener('click', e => {
   if (goBtn) {
     const bank = bankBySlug[goBtn.getAttribute('data-goto-bank')];
     if (bank) { searchInput.value = ''; goBank(bank.name); }
+    return;
+  }
+  const pdfBtn2 = e.target.closest ? e.target.closest('[data-pdf-bank]') : null;
+  if (pdfBtn2) {
+    const bank = bankBySlug[pdfBtn2.getAttribute('data-pdf-bank')];
+    if (bank) buildBankPdf(bank.name);
   }
 });
 bankSelect.addEventListener('change', () => goBank(bankSelect.value));
 regionSelect.addEventListener('change', () => {
-  const cur = bankSelect.value;
   fillBankSelect(bankSelect, regionSelect.value || '');
-  const stillThere = Array.prototype.some.call(bankSelect.options, o => o.value === cur);
-  if (stillThere) bankSelect.value = cur;
-  goBank(bankSelect.value);
+  bankSelect.value = '';
+  goBank('');
 });
 document.getElementById('fStatus').addEventListener('change', e => { fStatus = e.target.value; refreshView(); });
 document.getElementById('fMeasured').addEventListener('change', e => { fMeasured = e.target.checked; refreshView(); });
@@ -740,6 +839,11 @@ segmentSelect.addEventListener('change', () => goSegment(segmentSelect.value));
 cmpA.addEventListener('change', goCompare);
 cmpB.addEventListener('change', goCompare);
 document.getElementById('tabBank').addEventListener('click', () => { searchInput.value = ''; goBank(bankSelect.value); });
+document.getElementById('aboutBtn').addEventListener('click', function(){
+  const open = document.body.classList.toggle('about-open');
+  this.textContent = open ? '\u2190 Back to explore' : 'About & method';
+  if (open) window.scrollTo(0, 0);
+});
 document.getElementById('tabSegment').addEventListener('click', () => { searchInput.value = ''; goSegment(segmentSelect.value); });
 document.getElementById('tabCompare').addEventListener('click', () => { searchInput.value = ''; goCompare(); });
 let searchTimer = null;
