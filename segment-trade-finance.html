@@ -16,27 +16,120 @@
 <meta name="twitter:title" content="AI in Trade Finance: 12 bank deployments, every one sourced — Banking on AI">
 <meta name="twitter:description" content="AI in Trade Finance: 12 AI deployments across 12 of the world&#x27;s top 100 banks, in plain language, with status and sources. Banking on AI.">
 <meta name="twitter:image" content="https://bankingonai.deepanjanguha.work/og-cover.jpg">
-<meta name="theme-color" content="#163300">
+<meta name="theme-color" content="#0f130e">
+<script>(function(){var t='dark';var C={dark:"#0f130e",light:"#163300",blue:"#0a2f5c"};try{var s=localStorage.getItem('atlas-theme');if(s&&C[s])t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',C[t]);})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Banking on AI", "item": "https://bankingonai.deepanjanguha.work/"}, {"@type": "ListItem", "position": 2, "name": "Segments", "item": "https://bankingonai.deepanjanguha.work/"}, {"@type": "ListItem", "position": 3, "name": "Trade Finance", "item": "https://bankingonai.deepanjanguha.work/segment-trade-finance.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which banks use AI in trade finance?", "acceptedAnswer": {"@type": "Answer", "text": "The banks with deployments tracked here are: HSBC, DBS Group, HDFC Bank, State Bank of India, Mizuho Financial Group, Lloyds Banking Group, First Abu Dhabi Bank, Deutsche Bank, NatWest Group, Standard Chartered, Crédit Agricole, Maybank. The most active are DBS Group, Lloyds Banking Group, First Abu Dhabi Bank."}}, {"@type": "Question", "name": "How many AI deployments in trade finance have been tracked?", "acceptedAnswer": {"@type": "Answer", "text": "12 deployments across 12 banks, announced between January 2025 and December 2026. 2 of them report a measured result; the rest state an aim or no benefit, and this page says which."}}, {"@type": "Question", "name": "What is the latest AI development in trade finance?", "acceptedAnswer": {"@type": "Answer", "text": "Checks trade documents with generative AI at scale at DBS Group (November 2026, status: Live). DBS uses generative AI at scale to check trade documents, alongside compliance checks and credit memos. More than 70% of its trade finance business now starts digitally."}}, {"@type": "Question", "name": "How does Banking on AI check these deployments?", "acceptedAnswer": {"@type": "Answer", "text": "Every deployment is traced to an opened source, labelled as a bank announcement or independent reporting, and given a status: Live, Rolling out or Announced. Benefits are reported only where the source states them."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#163300;--green:#9fe870;--green-dark:#2ead4b;--tint:#f2f5f0;--card:#fff;--muted:#5d7079;--line:#e3eae0;--radius:24px}
+:root{
+  --ink:#e9efe7;
+  --green:#9fe870;
+  --green-dark:#7fd45e;
+  --tint:#0f130e;
+  --card:#1b211a;
+  --muted:#9aa79c;
+  --line:#2e382c;
+  --header-bg:rgba(15,19,14,.92);
+  --body2:#c6d0c2;
+  --soft:#24351f;
+  --soft2:#22301f;
+  --notice-line:#41523d;
+  --on-accent:#131f0c;
+  --st-live-c:#8fe388;
+  --st-live-bg:#1d3018;
+  --st-roll-c:#eec25e;
+  --st-roll-bg:#332a10;
+  --st-ann-c:#a7b3a8;
+  --st-ann-bg:#262d24;
+  --radius:24px;
+}
+html[data-theme="dark"]{
+  --ink:#e9efe7;
+  --green:#9fe870;
+  --green-dark:#7fd45e;
+  --tint:#0f130e;
+  --card:#1b211a;
+  --muted:#9aa79c;
+  --line:#2e382c;
+  --header-bg:rgba(15,19,14,.92);
+  --body2:#c6d0c2;
+  --soft:#24351f;
+  --soft2:#22301f;
+  --notice-line:#41523d;
+  --on-accent:#131f0c;
+  --st-live-c:#8fe388;
+  --st-live-bg:#1d3018;
+  --st-roll-c:#eec25e;
+  --st-roll-bg:#332a10;
+  --st-ann-c:#a7b3a8;
+  --st-ann-bg:#262d24;
+  --radius:24px;
+}
+html[data-theme="light"]{
+  --ink:#163300;
+  --green:#9fe870;
+  --green-dark:#2ead4b;
+  --tint:#f2f5f0;
+  --card:#ffffff;
+  --muted:#5d7079;
+  --line:#e3eae0;
+  --header-bg:rgba(242,245,240,.92);
+  --body2:#33413a;
+  --soft:#eaf7e9;
+  --soft2:#eef4e6;
+  --notice-line:#b9cbb2;
+  --on-accent:#163300;
+  --st-live-c:#145c1e;
+  --st-live-bg:#dff3da;
+  --st-roll-c:#7a4d00;
+  --st-roll-bg:#fdf0d3;
+  --st-ann-c:#5d7079;
+  --st-ann-bg:#eef1ee;
+  --radius:24px;
+}
+html[data-theme="blue"]{
+  --ink:#0a2f5c;
+  --green:#7ab8ff;
+  --green-dark:#0f5fc0;
+  --tint:#edf2f8;
+  --card:#ffffff;
+  --muted:#5a6d82;
+  --line:#d5e0ec;
+  --header-bg:rgba(237,242,248,.92);
+  --body2:#33475e;
+  --soft:#e2edfb;
+  --soft2:#e8f0f9;
+  --notice-line:#aec6df;
+  --on-accent:#0a2f5c;
+  --st-live-c:#14632e;
+  --st-live-bg:#e0f1e2;
+  --st-roll-c:#7a4d00;
+  --st-roll-bg:#fdf0d3;
+  --st-ann-c:#51606f;
+  --st-ann-bg:#edf1f5;
+  --radius:24px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--tint);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
 .wrap{max-width:980px;margin:0 auto;padding:0 24px}
-header.site{position:sticky;top:0;z-index:40;background:rgba(242,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site{position:sticky;top:0;z-index:40;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:980px;margin:0 auto;padding:0 24px}
 .wordmark{font-weight:900;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .wordmark span{color:var(--green-dark)}
 .byline{font-size:13px;font-weight:600;color:var(--muted)}
+.themeswitch{display:inline-flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.themeswitch button{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 11px;cursor:pointer}
+.themeswitch button:hover{color:var(--ink)}
+.themeswitch button.active{background:var(--green);color:var(--on-accent)}
+.themeswitch button.active:hover{color:var(--on-accent)}
 .crumbs{font-size:13.5px;font-weight:600;color:var(--muted);margin:22px 0 10px}
 .crumbs a{color:var(--green-dark);text-decoration:none}
 h1{font-size:clamp(28px,4.4vw,44px);font-weight:900;line-height:1.1;letter-spacing:-.03em}
 .meta{color:var(--muted);font-weight:600;font-size:15px;margin-top:8px}
-.answer{font-size:17px;color:#33413a;margin:16px 0 4px;max-width:760px}
-.takeaway{margin:10px 0 2px;font-size:15.5px;color:#33413a}
+.answer{font-size:17px;color:var(--body2);margin:16px 0 4px;max-width:760px}
+.takeaway{margin:10px 0 2px;font-size:15.5px;color:var(--body2)}
 .note{color:var(--muted);font-size:13.5px;margin-top:4px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
 .chip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 15px;font-size:13.5px;font-weight:700}
@@ -47,22 +140,22 @@ h2.seg::before{content:"";width:10px;height:10px;border-radius:3px;background:va
 .story h3{font-size:16.5px;font-weight:800;line-height:1.35;margin-top:6px}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .bdg{font-size:11.5px;font-weight:800;border-radius:999px;padding:2.5px 10px;letter-spacing:.01em}
-.st-live{background:#e2f5d9;color:#1e6b1e}.st-rolling{background:#fdf0d3;color:#8a5a00}.st-announced{background:#e8ecef;color:#4a5a63}
-.bdg.seg{background:#eef3ec;color:#33413a}.bdg.new{background:var(--green);color:var(--ink)}
-.ddate{display:inline-block;margin-top:7px;font-size:12px;font-weight:700;color:var(--green-dark);background:#eaf7e9;border-radius:999px;padding:2px 9px}
-.brief{margin-top:9px;font-size:15px;color:#33413a}
+.st-live{background:var(--st-live-bg);color:var(--st-live-c)}.st-rolling{background:var(--st-roll-bg);color:var(--st-roll-c)}.st-announced{background:var(--st-ann-bg);color:var(--st-ann-c)}
+.bdg.seg{background:var(--soft2);color:var(--body2)}.bdg.new{background:var(--green);color:var(--ink)}
+.ddate{display:inline-block;margin-top:7px;font-size:12px;font-weight:700;color:var(--green-dark);background:var(--soft);border-radius:999px;padding:2px 9px}
+.brief{margin-top:9px;font-size:15px;color:var(--body2)}
 .story h4{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:14px 0 3px}
-.story p.sec{font-size:14.5px;color:#33413a}
+.story p.sec{font-size:14.5px;color:var(--body2)}
 .src{margin-top:12px;font-size:12.5px;color:var(--muted);font-weight:600}
 .src a{color:var(--green-dark)}
-.notice{background:var(--card);border:1px dashed #b9cbb2;border-radius:var(--radius);padding:24px 26px;margin:20px 0 6px;font-size:15.5px;color:#33413a}
+.notice{background:var(--card);border:1px dashed var(--notice-line);border-radius:var(--radius);padding:24px 26px;margin:20px 0 6px;font-size:15.5px;color:var(--body2)}
 .jumpnav{font-size:13.5px;color:var(--muted);margin:14px 0 4px;line-height:2}
 .jumpnav a{color:var(--green-dark);font-weight:600;text-decoration:none;white-space:nowrap}
 .jumpnav a:hover{text-decoration:underline}
 .faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;margin:26px 0 6px}
 .faq h2{font-size:19px;font-weight:900;margin-bottom:8px}
 .faq h3{font-size:15px;font-weight:800;margin-top:14px}
-.faq p{font-size:14.5px;color:#33413a;margin-top:3px}
+.faq p{font-size:14.5px;color:var(--body2);margin-top:3px}
 .pagenav{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 6px}
 .pagenav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 17px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
 .pagenav a:hover{border-color:var(--green-dark)}
@@ -71,18 +164,19 @@ footer.site{padding:30px 0 44px;color:var(--muted);font-size:13.5px;font-weight:
 footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}
 .prose{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 32px;margin:20px 0 6px}
 .prose h2{font-size:19px;font-weight:900;margin:20px 0 6px}.prose h2:first-child{margin-top:0}
-.prose p{font-size:15px;color:#33413a;margin-top:6px}
-.prose ul{margin:8px 0 0 20px;font-size:15px;color:#33413a}
+.prose p{font-size:15px;color:var(--body2);margin-top:6px}
+.prose ul{margin:8px 0 0 20px;font-size:15px;color:var(--body2)}
 .prose li{margin-top:4px}
 .prose a{color:var(--green-dark)}
-@media(max-width:640px){.story{padding:16px}.faq,.prose{padding:20px}}
+@media(max-width:640px){.story{padding:16px}.faq,.prose{padding:20px}.byline{display:none}.themeswitch button{padding:4px 8px;font-size:11.5px}}
 </style>
 </head>
 <body>
-<header class="site"><div class="header-in"><a class="wordmark" href="index.html">Banking on <span>AI</span></a><span class="byline">By Deepanjan Guha</span></div></header>
+<header class="site"><div class="header-in"><a class="wordmark" href="index.html">Banking on <span>AI</span></a><div class="themeswitch" role="group" aria-label="Colour theme"><button type="button" data-set-theme="dark">Dark</button><button type="button" data-set-theme="light">Light</button><button type="button" data-set-theme="blue">Blue</button></div><span class="byline">By Deepanjan Guha</span></div></header>
 <main class="wrap">
 <nav class="crumbs"><a href="index.html">Banking on AI</a> &rsaquo; <a href="index.html">Segments</a> &rsaquo; Trade Finance</nav><h1>AI in Trade Finance</h1><p class="answer">As of December 2026, <b>12 of the world&rsquo;s top 100 banks</b> have <b>12 AI deployments</b> in trade finance tracked by Banking on AI. AI in trade finance: document checking, compliance screening and trade processing. Every deployment below is explained in plain language, with its status and the source behind it.</p><div class="chips"><span class="chip"><b>12</b> deployments</span><span class="chip"><b>12</b> banks</span><span class="chip"><b>2</b> with a measured result</span></div><section class="faq"><h2>Common questions</h2><h3>Which banks use AI in trade finance?</h3><p>The banks with deployments tracked here are: HSBC, DBS Group, HDFC Bank, State Bank of India, Mizuho Financial Group, Lloyds Banking Group, First Abu Dhabi Bank, Deutsche Bank, NatWest Group, Standard Chartered, Crédit Agricole, Maybank. The most active are DBS Group, Lloyds Banking Group, First Abu Dhabi Bank.</p><h3>How many AI deployments in trade finance have been tracked?</h3><p>12 deployments across 12 banks, announced between January 2025 and December 2026. 2 of them report a measured result; the rest state an aim or no benefit, and this page says which.</p><h3>What is the latest AI development in trade finance?</h3><p>Checks trade documents with generative AI at scale at DBS Group (November 2026, status: Live). DBS uses generative AI at scale to check trade documents, alongside compliance checks and credit memos. More than 70% of its trade finance business now starts digitally.</p><h3>How does Banking on AI check these deployments?</h3><p>Every deployment is traced to an opened source, labelled as a bank announcement or independent reporting, and given a status: Live, Rolling out or Announced. Benefits are reported only where the source states them.</p></section><nav class="jumpnav">Jump to a bank: <a href="#bank-hsbc">HSBC (1)</a> &middot; <a href="#bank-dbs-group">DBS Group (1)</a> &middot; <a href="#bank-hdfc-bank">HDFC Bank (1)</a> &middot; <a href="#bank-state-bank-of-india">State Bank of India (1)</a> &middot; <a href="#bank-mizuho-financial-group">Mizuho Financial Group (1)</a> &middot; <a href="#bank-lloyds-banking-group">Lloyds Banking Group (1)</a> &middot; <a href="#bank-first-abu-dhabi-bank">First Abu Dhabi Bank (1)</a> &middot; <a href="#bank-deutsche-bank">Deutsche Bank (1)</a> &middot; <a href="#bank-natwest-group">NatWest Group (1)</a> &middot; <a href="#bank-standard-chartered">Standard Chartered (1)</a> &middot; <a href="#bank-credit-agricole">Crédit Agricole (1)</a> &middot; <a href="#bank-maybank">Maybank (1)</a></nav><h2 class="seg" id="bank-hsbc"><a href="bank-hsbc.html" style="color:inherit;text-decoration:none">#7 HSBC</a></h2><article class="story" id="story-hsbc--smart-checking-reads-trade-documents-with-ai"><div class="badges"><span class="bdg st-rolling">Rolling out</span><span class="bdg seg">Trade Finance</span></div><h3>Smart Checking reads trade documents with AI</h3><span class="ddate">Announced September 2026</span><p class="brief">Smart Checking reads complex trade documents and turns them into structured data for review. It works on documentary trade in the UK, Hong Kong and the UAE.</p><p class="src">Source (Independent reporting): <a href="https://www.pymnts.com/news/artificial-intelligence/2026/hsbc-deploys-ai-to-enhance-trade-finance-operations/" rel="noopener" target="_blank">HSBC Deploys AI to Enhance Trade Finance Operations&quot; (PYMNTS, 28 September 2026)</a></p><p class="src"><a href="bank-hsbc.html#story-hsbc--smart-checking-reads-trade-documents-with-ai">Read the full story</a></p></article><h2 class="seg" id="bank-dbs-group"><a href="bank-dbs-group.html" style="color:inherit;text-decoration:none">#18 DBS Group</a></h2><article class="story" id="story-dbs-group--checks-trade-documents-with-generative-ai-at-scale"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Trade Finance</span></div><h3>Checks trade documents with generative AI at scale</h3><span class="ddate">Announced November 2026</span><p class="brief">DBS uses generative AI at scale to check trade documents, alongside compliance checks and credit memos. More than 70% of its trade finance business now starts digitally.</p><p class="src">Source (Independent reporting): <a href="https://live.theasianbanker.com/video/can-dbs-make-transaction-banking-convergence-work-across-new-trade-corridors" rel="noopener" target="_blank">Can DBS make transaction banking convergence work across new trade corridors?&quot; (The Asian Banker, November 2026)</a></p><p class="src"><a href="bank-dbs-group.html#story-dbs-group--checks-trade-documents-with-generative-ai-at-scale">Read the full story</a></p></article><h2 class="seg" id="bank-hdfc-bank"><a href="bank-hdfc-bank.html" style="color:inherit;text-decoration:none">#20 HDFC Bank</a></h2><article class="story" id="story-hdfc-bank--genai-extracts-data-from-import-remittance-documents-across-india"><div class="badges"><span class="bdg st-rolling">Rolling out</span><span class="bdg seg">Trade Finance</span></div><h3>GenAI extracts data from import remittance documents across India</h3><span class="ddate">Announced July 2026</span><p class="brief">Generative AI extracts fields from import remittance documents across India. A companion tool for wider trade document handling is in early rollout.</p><p class="src">Source (Independent reporting): <a href="https://www.expresscomputer.in/news/inside-hdfc-banks-big-ai-bet-why-indias-largest-private-lender-is-betting-on-infrastructure-over-features/136895/" rel="noopener" target="_blank">Inside HDFC Bank&#x27;s big AI bet: Why India&#x27;s largest private lender is betting on infrastructure over features&quot; (Express Computer, 20 July 2026)</a></p><p class="src"><a href="bank-hdfc-bank.html#story-hdfc-bank--genai-extracts-data-from-import-remittance-documents-across-india">Read the full story</a></p></article><h2 class="seg" id="bank-state-bank-of-india"><a href="bank-state-bank-of-india.html" style="color:inherit;text-decoration:none">#26 State Bank of India</a></h2><article class="story" id="story-state-bank-of-india--plans-ai-scrutiny-of-lc-documents-and-agentic-drafting-of-smart-lcs-an"><div class="badges"><span class="bdg st-announced">Announced</span><span class="bdg seg">Trade Finance</span></div><h3>Plans AI scrutiny of LC documents and agentic drafting of smart LCs and guarantees</h3><span class="ddate">Announced May 2026</span><p class="brief">SBI&#x27;s annual report lists AI use cases for trade finance, including document scrutiny for LC and bill documents. Agentic AI would generate smart LCs and bank guarantees.</p><p class="src">Source (Bank announcement): <a href="https://nsearchives.nseindia.com/annual_reports/AR_29279_SBIN_2025_2026_A_22551017_26052026223038.pdf" rel="noopener" target="_blank">Annual Report 2025-26&quot; (State Bank of India, 26 May 2026)</a></p><p class="src"><a href="bank-state-bank-of-india.html#story-state-bank-of-india--plans-ai-scrutiny-of-lc-documents-and-agentic-drafting-of-smart-lcs-an">Read the full story</a></p></article><h2 class="seg" id="bank-mizuho-financial-group"><a href="bank-mizuho-financial-group.html" style="color:inherit;text-decoration:none">#27 Mizuho Financial Group</a></h2><article class="story" id="story-mizuho-financial-group--selects-traydstream-to-automate-trade-document-checking"><div class="badges"><span class="bdg st-announced">Announced</span><span class="bdg seg">Trade Finance</span></div><h3>Selects Traydstream to automate trade document checking</h3><span class="ddate">Announced October 2026</span><p class="brief">Mizuho Bank has selected Traydstream&#x27;s TraydCheck and TraydConnect for its trade finance digitisation programme. The move means all three Japanese megabanks now use the same document checking platform.</p><p class="src">Source (Independent reporting): <a href="https://ibsintelligence.com/ibsi-news/mizuho-bank-selects-traydstream-to-digitise-trade-finance-operations/" rel="noopener" target="_blank">Mizuho Bank selects Traydstream to digitise trade finance&quot; (IBS Intelligence, 1 October 2026)</a></p><p class="src"><a href="bank-mizuho-financial-group.html#story-mizuho-financial-group--selects-traydstream-to-automate-trade-document-checking">Read the full story</a></p></article><h2 class="seg" id="bank-lloyds-banking-group"><a href="bank-lloyds-banking-group.html" style="color:inherit;text-decoration:none">#49 Lloyds Banking Group</a></h2><article class="story" id="story-lloyds-banking-group--launches-export-assist-to-check-exporters-lc-documents-before-submissi"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Trade Finance</span></div><h3>Launches Export Assist to check exporters&#x27; LC documents before submission</h3><span class="ddate">Announced November 2026</span><p class="brief">Lloyds has launched Export Assist, an AI tool that checks UK exporters&#x27; letter of credit documents for errors before submission. It is open to any UK exporter for £50 per use.</p><p class="src">Source (Independent reporting): <a href="https://www.gtreview.com/news/digital-trade/lloyds-unveils-ai-tool-to-spot-document-errors-for-uk-exporters/" rel="noopener" target="_blank">Lloyds unveils AI tool to spot document errors for UK exporters&quot; (Global Trade Review, 11 November 2026)</a></p><p class="src"><a href="bank-lloyds-banking-group.html#story-lloyds-banking-group--launches-export-assist-to-check-exporters-lc-documents-before-submissi">Read the full story</a></p></article><h2 class="seg" id="bank-first-abu-dhabi-bank"><a href="bank-first-abu-dhabi-bank.html" style="color:inherit;text-decoration:none">#51 First Abu Dhabi Bank</a></h2><article class="story" id="story-first-abu-dhabi-bank--agentic-ai-workflows-for-trade-document-processing"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Trade Finance</span></div><h3>Agentic AI workflows for trade document processing</h3><span class="ddate">Announced October 2026</span><p class="brief">FAB uses AI-enabled workflows to check and process trade documents, now handling most of its trade volumes. Paperwork that once took days of manual checking is turned around far faster for importers and exporters.</p><p class="src">Source (Bank announcement): <a href="https://www.theasianbanker.com/updates-and-articles/fab-cuts-trade-document-processing-times-by-over-70-bbva-reports-28-developer-productivity-gain" rel="noopener" target="_blank">FAB cuts trade-document processing times by over 70%, BBVA reports 28% developer productivity gain&quot; (The Asian Banker, November 2026, reporting FAB&#x27;s disclosure of 29 October 2026)</a></p><p class="src"><a href="bank-first-abu-dhabi-bank.html#story-first-abu-dhabi-bank--agentic-ai-workflows-for-trade-document-processing">Read the full story</a></p></article><h2 class="seg" id="bank-deutsche-bank"><a href="bank-deutsche-bank.html" style="color:inherit;text-decoration:none">#54 Deutsche Bank</a></h2><article class="story" id="story-deutsche-bank--expands-traydstream-automation-across-export-and-import-documentary-bu"><div class="badges"><span class="bdg st-rolling">Rolling out</span><span class="bdg seg">Trade Finance</span></div><h3>Expands Traydstream automation across export and import documentary business</h3><span class="ddate">Announced October 2025</span><p class="brief">Traydstream&#x27;s intelligent trade finance processing is expanding across export and import documentary business. New features include LC workability checks before the bank advises or confirms a credit.</p><p class="src">Source (Independent reporting): <a href="https://traydstream.com/news/traydstream-and-deutsche-bank-extend-strategic-partnership-to-advance-intelligent-trade-finance" rel="noopener" target="_blank">Traydstream and Deutsche Bank Extend Strategic Partnership to Advance Intelligent Trade Finance&quot; (Traydstream, 3 October 2025)</a></p><p class="src"><a href="bank-deutsche-bank.html#story-deutsche-bank--expands-traydstream-automation-across-export-and-import-documentary-bu">Read the full story</a></p></article><h2 class="seg" id="bank-natwest-group"><a href="bank-natwest-group.html" style="color:inherit;text-decoration:none">#55 NatWest Group</a></h2><article class="story" id="story-natwest-group--brings-in-cleareye-ai-to-automate-trade-document-checks-and-tbml-scree"><div class="badges"><span class="bdg st-announced">Announced</span><span class="bdg seg">Trade Finance</span></div><h3>Brings in Cleareye.ai to automate trade document checks and TBML screening</h3><span class="ddate">Announced May 2026</span><p class="brief">NatWest is working with Cleareye.ai to automate checks on complex trade documents. The software checks trades against ICC rules and runs AI-driven trade-based money laundering checks.</p><p class="src">Source (Independent reporting): <a href="https://www.computerweekly.com/news/366643529/NatWest-inks-AI-deal-for-trade-finance" rel="noopener" target="_blank">NatWest inks AI deal for trade finance&quot; (Computer Weekly, 27 May 2026)</a></p><p class="src"><a href="bank-natwest-group.html#story-natwest-group--brings-in-cleareye-ai-to-automate-trade-document-checks-and-tbml-scree">Read the full story</a></p></article><h2 class="seg" id="bank-standard-chartered"><a href="bank-standard-chartered.html" style="color:inherit;text-decoration:none">#62 Standard Chartered</a></h2><article class="story" id="story-standard-chartered--pilots-an-ai-engine-to-catch-document-discrepancies-before-submission"><div class="badges"><span class="bdg st-announced">Announced</span><span class="bdg seg">Trade Finance</span></div><h3>Pilots an AI engine to catch document discrepancies before submission</h3><span class="ddate">Announced February 2026</span><p class="brief">An AI engine for augmented document checking in trade finance is being piloted. It helps clients detect and fix discrepancies in their documents before they submit them.</p><p class="src">Source (Independent reporting): <a href="https://gfmag.com/award/worlds-best-trade-finance-providers-2026/" rel="noopener" target="_blank">World&#x27;s Best Trade Finance Providers 2026&quot; (Global Finance, 12 February 2026)</a></p><p class="src"><a href="bank-standard-chartered.html#story-standard-chartered--pilots-an-ai-engine-to-catch-document-discrepancies-before-submission">Read the full story</a></p></article><h2 class="seg" id="bank-credit-agricole"><a href="bank-credit-agricole.html" style="color:inherit;text-decoration:none">#64 Crédit Agricole</a></h2><article class="story" id="story-cr-dit-agricole--builds-ai-drafting-into-the-optimtrade-trade-finance-portal-with-komgo"><div class="badges"><span class="bdg st-announced">Announced</span><span class="bdg seg">Trade Finance</span></div><h3>Builds AI drafting into the Optimtrade trade finance portal with Komgo</h3><span class="ddate">Announced September 2026</span><p class="brief">AI drafting is being built into Optimtrade, the digital trade finance portal, with Komgo. An AI agent will draft guarantee, letter of credit and standby instructions from documents clients upload.</p><p class="src">Source (Independent reporting): <a href="https://www.komgo.io/newsroom/credit-agricole-cib-and-komgo-collaborate-to-bring-ai-powered-capabilities-to-optimtrade" rel="noopener" target="_blank">Crédit Agricole CIB and Komgo collaborate to bring AI-powered capabilities to Optimtrade&quot; (Komgo, 24 September 2026)</a></p><p class="src"><a href="bank-credit-agricole.html#story-cr-dit-agricole--builds-ai-drafting-into-the-optimtrade-trade-finance-portal-with-komgo">Read the full story</a></p></article><h2 class="seg" id="bank-maybank"><a href="bank-maybank.html" style="color:inherit;text-decoration:none">#88 Maybank</a></h2><article class="story" id="story-maybank--runs-conpend-trade-ai-for-document-checks-on-its-regional-trade-platfo"><div class="badges"><span class="bdg st-live">Live</span><span class="bdg seg">Trade Finance</span></div><h3>Runs Conpend Trade AI for document checks on its regional trade platform</h3><span class="ddate">Announced April 2026</span><p class="brief">A single regional trade platform, built on Finastra technology, includes Conpend Trade AI. It automates document recognition, compliance validation and anti-money laundering checks across Malaysia, Singapore and Indonesia.</p><p class="src">Source (Independent reporting): <a href="https://www.finastra.com/sites/default/files/file/2026-04/customer-story-maybank-powers-asean-trade-growth-finastras-trade-platform.pdf" rel="noopener" target="_blank">Maybank powers ASEAN trade growth with Finastra&#x27;s trade platform&quot; (Finastra, April 2026)</a></p><p class="src"><a href="bank-maybank.html#story-maybank--runs-conpend-trade-ai-for-document-checks-on-its-regional-trade-platfo">Read the full story</a></p></article><nav class="pagenav"><a href="segment-retail-banking.html">Retail Banking</a><a href="segment-private-banking.html">Private Banking</a><a href="segment-corporate-banking.html">Corporate Banking</a><a href="segment-institutional-banking.html">Institutional Banking</a><a href="segment-treasury.html">Treasury</a><a href="segment-payments-remittances.html">Payments &amp; Remittances</a><a href="segment-contact-centre.html">Contact Centre</a><a href="segment-enterprise-wide.html">Enterprise-wide</a></nav>
 </main>
-<footer class="site">Banking on AI &middot; By Deepanjan Guha &middot; Data as of 3 December 2026 &middot; <a href="about.html">About &amp; methodology</a> &middot; <a href="whats-new.html">What&rsquo;s new</a></footer>
+<footer class="site">Banking on AI &middot; By Deepanjan Guha &middot; Data as of 3 December 2026 &middot; <a href="about.html">How this atlas is built</a> &middot; <a href="whats-new.html">What&rsquo;s new</a></footer>
+<script>(function(){var C={dark:"#0f130e",light:"#163300",blue:"#0a2f5c"};function sync(){var cur=document.documentElement.getAttribute('data-theme')||'dark';document.querySelectorAll('[data-set-theme]').forEach(function(b){var on=b.getAttribute('data-set-theme')===cur;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});}document.querySelectorAll('[data-set-theme]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-set-theme');document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('atlas-theme',t);}catch(e){}var m=document.querySelector('meta[name="theme-color"]');if(m&&C[t])m.setAttribute('content',C[t]);sync();});});sync();})();</script>
 </body>
 </html>
