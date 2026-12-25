@@ -1,6 +1,6 @@
 # Banking on AI
 
-> A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation (January 2025 – December 2026), classified by business segment, with status (Live / Rolling out / Announced), source type and reported benefit for each of the 337 deployments. Refreshed monthly. Curated by Deepanjan Guha.
+> A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation (January 2025 – December 2026), classified by business segment, with status (Live / Rolling out / Announced), source type and reported benefit for each of the 336 deployments. Refreshed monthly. Curated by Deepanjan Guha.
 
 ## Segments
 
@@ -12,7 +12,7 @@
 - [AI in Trade Finance](https://bankingonai.deepanjanguha.work/segment-trade-finance.html): 12 deployments
 - [AI in Payments & Remittances](https://bankingonai.deepanjanguha.work/segment-payments-remittances.html): 27 deployments
 - [AI in Contact Centre](https://bankingonai.deepanjanguha.work/segment-contact-centre.html): 56 deployments
-- [AI in Enterprise-wide](https://bankingonai.deepanjanguha.work/segment-enterprise-wide.html): 119 deployments
+- [AI in Enterprise-wide](https://bankingonai.deepanjanguha.work/segment-enterprise-wide.html): 118 deployments
 
 ## Banks
 
@@ -110,12 +110,12 @@
 - [Capitec Bank](https://bankingonai.deepanjanguha.work/bank-capitec-bank.html): rank #92, South Africa, 3 AI deployments tracked
 - [Huntington Bancshares](https://bankingonai.deepanjanguha.work/bank-huntington-bancshares.html): rank #93, USA, 3 AI deployments tracked
 - [China Everbright Bank](https://bankingonai.deepanjanguha.work/bank-china-everbright-bank.html): rank #94, China, 1 AI deployments tracked
-- [FirstRand](https://bankingonai.deepanjanguha.work/bank-firstrand.html): rank #95, South Africa, 2 AI deployments tracked
-- [OTP Bank](https://bankingonai.deepanjanguha.work/bank-otp-bank.html): rank #96, Hungary, 2 AI deployments tracked
-- [Resona Holdings](https://bankingonai.deepanjanguha.work/bank-resona-holdings.html): rank #97, Japan, 1 AI deployments tracked
-- [Credicorp](https://bankingonai.deepanjanguha.work/bank-credicorp.html): rank #98, Bermuda, 2 AI deployments tracked
-- [Bank Hapoalim](https://bankingonai.deepanjanguha.work/bank-bank-hapoalim.html): rank #99, Israel, 1 AI deployments tracked
-- [BPER Banca](https://bankingonai.deepanjanguha.work/bank-bper-banca.html): rank #100, Italy, 1 AI deployments tracked
+- [BPER Banca](https://bankingonai.deepanjanguha.work/bank-bper-banca.html): rank #95, Italy, 1 AI deployments tracked
+- [Banco Bradesco](https://bankingonai.deepanjanguha.work/bank-banco-bradesco.html): rank #96, Brazil, 0 AI deployments tracked
+- [FirstRand](https://bankingonai.deepanjanguha.work/bank-firstrand.html): rank #97, South Africa, 2 AI deployments tracked
+- [OTP Bank](https://bankingonai.deepanjanguha.work/bank-otp-bank.html): rank #98, Hungary, 2 AI deployments tracked
+- [Credicorp](https://bankingonai.deepanjanguha.work/bank-credicorp.html): rank #99, Bermuda, 2 AI deployments tracked
+- [Bank Hapoalim](https://bankingonai.deepanjanguha.work/bank-bank-hapoalim.html): rank #100, Israel, 1 AI deployments tracked
 
 ## About
 

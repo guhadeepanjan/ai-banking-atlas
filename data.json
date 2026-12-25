@@ -4,601 +4,701 @@
    "rank": 1,
    "name": "JPMorgan Chase",
    "country": "USA",
-   "cap": 842.09
+   "cap": 842.09,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 2,
    "name": "China Construction Bank",
    "country": "China",
-   "cap": 494.25
+   "cap": 494.25,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 3,
    "name": "Agricultural Bank of China",
    "country": "China",
-   "cap": 418.07
+   "cap": 418.07,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 4,
    "name": "Bank of China",
    "country": "China",
-   "cap": 362.65
+   "cap": 362.65,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 5,
    "name": "ICBC",
    "country": "China",
-   "cap": 348.32
+   "cap": 348.32,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 6,
    "name": "Bank of America",
    "country": "USA",
-   "cap": 335.07
+   "cap": 335.07,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 7,
    "name": "HSBC",
    "country": "UK",
-   "cap": 280.25
+   "cap": 280.25,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 8,
    "name": "Morgan Stanley",
    "country": "USA",
-   "cap": 263.82
+   "cap": 263.82,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 9,
    "name": "Royal Bank of Canada",
    "country": "Canada",
-   "cap": 261.83
+   "cap": 261.83,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 10,
    "name": "Wells Fargo",
    "country": "USA",
-   "cap": 243.72
+   "cap": 243.72,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 11,
    "name": "Goldman Sachs",
    "country": "USA",
-   "cap": 232.48
+   "cap": 232.48,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 12,
    "name": "Mitsubishi UFJ Financial",
    "country": "Japan",
-   "cap": 219.2
+   "cap": 219.2,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 13,
    "name": "Toronto-Dominion Bank",
    "country": "Canada",
-   "cap": 188.95
+   "cap": 188.95,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 14,
    "name": "Citigroup",
    "country": "USA",
-   "cap": 188.44
+   "cap": 188.44,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 15,
    "name": "Commonwealth Bank",
    "country": "Australia",
-   "cap": 186.46
+   "cap": 186.46,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 16,
    "name": "China Merchants Bank",
    "country": "China",
-   "cap": 169.89
+   "cap": 169.89,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 17,
    "name": "Santander",
    "country": "Spain",
-   "cap": 165.52
+   "cap": 165.52,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 18,
    "name": "DBS Group",
    "country": "Singapore",
-   "cap": 144.06
+   "cap": 144.06,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 19,
    "name": "Sumitomo Mitsui Financial Group",
    "country": "Japan",
-   "cap": 141.97
+   "cap": 141.97,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 20,
    "name": "HDFC Bank",
    "country": "India",
-   "cap": 141.78
+   "cap": 141.78,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 21,
    "name": "UBS",
    "country": "Switzerland",
-   "cap": 136.81
+   "cap": 136.81,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 22,
    "name": "BBVA",
    "country": "Spain",
-   "cap": 132.33
+   "cap": 132.33,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 23,
    "name": "ICICI Bank",
    "country": "India",
-   "cap": 128.96
+   "cap": 128.96,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 24,
    "name": "Bank of Communications",
    "country": "China",
-   "cap": 121.2
+   "cap": 121.2,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 25,
    "name": "UniCredit",
    "country": "Italy",
-   "cap": 121.0
+   "cap": 121.0,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 26,
    "name": "State Bank of India",
    "country": "India",
-   "cap": 113.92
+   "cap": 113.92,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 27,
    "name": "Mizuho Financial Group",
    "country": "Japan",
-   "cap": 113.48
+   "cap": 113.48,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 28,
    "name": "Bank of Montreal",
    "country": "Canada",
-   "cap": 111.73
+   "cap": 111.73,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 29,
    "name": "Capital One",
    "country": "USA",
-   "cap": 109.09
+   "cap": 109.09,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 30,
    "name": "BNP Paribas",
    "country": "France",
-   "cap": 107.78
+   "cap": 107.78,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 31,
    "name": "Postal Savings Bank of China",
    "country": "China",
-   "cap": 107.59
+   "cap": 107.59,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 32,
    "name": "Intesa Sanpaolo",
    "country": "Italy",
-   "cap": 105.44
+   "cap": 105.44,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 33,
    "name": "Scotiabank",
    "country": "Canada",
-   "cap": 103.75
+   "cap": 103.75,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 34,
    "name": "BNY Mellon",
    "country": "USA",
-   "cap": 97.71
+   "cap": 97.71,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 35,
    "name": "Al Rajhi Bank",
    "country": "Saudi Arabia",
-   "cap": 96.5
+   "cap": 96.5,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 36,
    "name": "CIBC",
    "country": "Canada",
-   "cap": 95.99
+   "cap": 95.99,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 37,
    "name": "OCBC Bank",
    "country": "Singapore",
-   "cap": 91.8
+   "cap": 91.8,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 38,
    "name": "U.S. Bancorp",
    "country": "USA",
-   "cap": 90.48
+   "cap": 90.48,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 39,
    "name": "PNC Financial Services",
    "country": "USA",
-   "cap": 86.74
+   "cap": 86.74,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 40,
    "name": "CaixaBank",
    "country": "Spain",
-   "cap": 85.48
+   "cap": 85.48,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 41,
    "name": "ING",
    "country": "Netherlands",
-   "cap": 85.28
+   "cap": 85.28,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 42,
    "name": "Westpac Banking",
    "country": "Australia",
-   "cap": 79.91
+   "cap": 79.91,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 43,
    "name": "CITIC Bank",
    "country": "China",
-   "cap": 79.66
+   "cap": 79.66,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 44,
    "name": "Sberbank",
    "country": "Russia",
-   "cap": 76.81
+   "cap": 76.81,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 45,
    "name": "ANZ Bank",
    "country": "Australia",
-   "cap": 76.33
+   "cap": 76.33,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 46,
    "name": "National Australia Bank",
    "country": "Australia",
-   "cap": 74.39
+   "cap": 74.39,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 47,
    "name": "Itaú Unibanco",
    "country": "Brazil",
-   "cap": 74.06
+   "cap": 74.06,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 48,
    "name": "Barclays",
    "country": "UK",
-   "cap": 70.58
+   "cap": 70.58,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 49,
    "name": "Lloyds Banking Group",
    "country": "UK",
-   "cap": 70.36
+   "cap": 70.36,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 50,
    "name": "Japan Post Bank",
    "country": "Japan",
-   "cap": 67.4
+   "cap": 67.4,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 51,
    "name": "First Abu Dhabi Bank",
    "country": "UAE",
-   "cap": 65.87
+   "cap": 65.87,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 52,
    "name": "Industrial Bank",
    "country": "China",
-   "cap": 65.04
+   "cap": 65.04,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 53,
    "name": "Bank of China (Hong Kong)",
    "country": "Hong Kong",
-   "cap": 61.35
+   "cap": 61.35,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 54,
    "name": "Deutsche Bank",
    "country": "Germany",
-   "cap": 61.27
+   "cap": 61.27,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 55,
    "name": "NatWest Group",
    "country": "UK",
-   "cap": 60.63
+   "cap": 60.63,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 56,
    "name": "Emirates NBD",
    "country": "UAE",
-   "cap": 58.81
+   "cap": 58.81,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 57,
    "name": "Nordea Bank",
    "country": "Finland",
-   "cap": 58.78
+   "cap": 58.78,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 58,
    "name": "Saudi National Bank",
    "country": "Saudi Arabia",
-   "cap": 58.02
+   "cap": 58.02,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 59,
    "name": "Truist Financial",
    "country": "USA",
-   "cap": 56.9
+   "cap": 56.9,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 60,
    "name": "Kotak Mahindra Bank",
    "country": "India",
-   "cap": 54.91
+   "cap": 54.91,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 61,
    "name": "National Bank of Canada",
    "country": "Canada",
-   "cap": 53.98
+   "cap": 53.98,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 62,
    "name": "Standard Chartered",
    "country": "UK",
-   "cap": 53.4
+   "cap": 53.4,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 63,
    "name": "Shanghai Pudong Development Bank",
    "country": "China",
-   "cap": 53.33
+   "cap": 53.33,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 64,
    "name": "Crédit Agricole",
    "country": "France",
-   "cap": 50.56
+   "cap": 50.56,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 65,
    "name": "Société Générale",
    "country": "France",
-   "cap": 48.94
+   "cap": 48.94,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 66,
    "name": "Axis Bank",
    "country": "India",
-   "cap": 47.92
+   "cap": 47.92,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 67,
    "name": "Erste Group Bank",
    "country": "Austria",
-   "cap": 46.4
+   "cap": 46.4,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 68,
    "name": "Fifth Third Bank",
    "country": "USA",
-   "cap": 46.19
+   "cap": 46.19,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 69,
    "name": "Kuwait Finance House",
    "country": "Kuwait",
-   "cap": 46.09
+   "cap": 46.09,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 70,
    "name": "QNB (Qatar National Bank)",
    "country": "Qatar",
-   "cap": 44.87
+   "cap": 44.87,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 71,
    "name": "UOB",
    "country": "Singapore",
-   "cap": 44.87
+   "cap": 44.87,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 72,
    "name": "Swedbank",
    "country": "Sweden",
-   "cap": 43.91
+   "cap": 43.91,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 73,
    "name": "State Street",
    "country": "USA",
-   "cap": 43.76
+   "cap": 43.76,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 74,
    "name": "Danske Bank",
    "country": "Denmark",
-   "cap": 41.86
+   "cap": 41.86,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 75,
    "name": "Commerzbank",
    "country": "Germany",
-   "cap": 41.02
+   "cap": 41.02,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 76,
    "name": "Abu Dhabi Commercial Bank (ADCB)",
    "country": "UAE",
-   "cap": 40.37
+   "cap": 40.37,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 77,
    "name": "SEB (Skandinaviska Enskilda Banken)",
    "country": "Sweden",
-   "cap": 39.91
+   "cap": 39.91,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 78,
    "name": "Bank Central Asia",
    "country": "Indonesia",
-   "cap": 39.07
+   "cap": 39.07,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 79,
    "name": "KB Financial Group",
    "country": "South Korea",
-   "cap": 38.23
+   "cap": 38.23,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 80,
    "name": "Bank of Jiangsu",
    "country": "China",
-   "cap": 37.2
+   "cap": 37.2,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 81,
    "name": "Ping An Bank",
    "country": "China",
-   "cap": 36.11
+   "cap": 36.11,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 82,
    "name": "Banco Santander Brasil",
    "country": "Brazil",
-   "cap": 35.64
+   "cap": 35.64,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 83,
    "name": "BTG Pactual",
    "country": "Brazil",
-   "cap": 35.53
+   "cap": 35.53,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 84,
    "name": "Banca Monte dei Paschi di Siena",
    "country": "Italy",
-   "cap": 35.03
+   "cap": 35.03,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 85,
    "name": "Bank of Ningbo",
    "country": "China",
-   "cap": 34.88
+   "cap": 34.88,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 86,
    "name": "ABN AMRO",
    "country": "Netherlands",
-   "cap": 33.67
+   "cap": 33.67,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 87,
    "name": "PKO Bank Polski",
    "country": "Poland",
-   "cap": 33.53
+   "cap": 33.53,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 88,
    "name": "Maybank",
    "country": "Malaysia",
-   "cap": 32.05
+   "cap": 32.05,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 89,
    "name": "Bank Leumi",
    "country": "Israel",
-   "cap": 30.95
+   "cap": 30.95,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 90,
    "name": "Svenska Handelsbanken",
    "country": "Sweden",
-   "cap": 30.78
+   "cap": 30.78,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 91,
    "name": "M&T Bank",
    "country": "USA",
-   "cap": 30.74
+   "cap": 30.74,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 92,
    "name": "Capitec Bank",
    "country": "South Africa",
-   "cap": 30.34
+   "cap": 30.34,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 93,
    "name": "Huntington Bancshares",
    "country": "USA",
-   "cap": 29.78
+   "cap": 29.78,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 94,
    "name": "China Everbright Bank",
    "country": "China",
-   "cap": 29.08
+   "cap": 29.08,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 95,
-   "name": "FirstRand",
-   "country": "South Africa",
-   "cap": 28.18
+   "name": "BPER Banca",
+   "country": "Italy",
+   "cap": 28.24,
+   "cap_date": "25 Dec 2026"
   },
   {
    "rank": 96,
-   "name": "OTP Bank",
-   "country": "Hungary",
-   "cap": 27.88
+   "name": "Banco Bradesco",
+   "country": "Brazil",
+   "cap": 28.13,
+   "cap_date": "25 Dec 2026"
   },
   {
    "rank": 97,
-   "name": "Resona Holdings",
-   "country": "Japan",
-   "cap": 27.66
+   "name": "FirstRand",
+   "country": "South Africa",
+   "cap": 28.18,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 98,
-   "name": "Credicorp",
-   "country": "Bermuda",
-   "cap": 27.13
+   "name": "OTP Bank",
+   "country": "Hungary",
+   "cap": 27.88,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 99,
-   "name": "Bank Hapoalim",
-   "country": "Israel",
-   "cap": 27.07
+   "name": "Credicorp",
+   "country": "Bermuda",
+   "cap": 27.13,
+   "cap_date": "25 Nov 2026"
   },
   {
    "rank": 100,
-   "name": "BPER Banca",
-   "country": "Italy",
-   "cap": 27.02
+   "name": "Bank Hapoalim",
+   "country": "Israel",
+   "cap": 27.07,
+   "cap_date": "25 Nov 2026"
   }
  ],
  "deployments": [
@@ -5872,27 +5972,6 @@
    "theme": "Governance, risk & control",
    "source_type": "Independent reporting",
    "benefit_kind": "Measured result"
-  },
-  {
-   "bank": "Resona Holdings",
-   "segment": "Enterprise-wide",
-   "title": "Generative AI reaches about 30,000 group employees",
-   "date": "June 2026",
-   "brief": "Resona has given about 30,000 group employees access to generative AI tools. AI use is a default part of daily work across the whole group, not a specialist pilot.",
-   "what": "Resona president Masahiro Minami stated the figure in June 2026, as reported by Jiji Press. The report's main subject was Resona's new AI security team, formed as AI-related risks grow.",
-   "how": "Group employees use generative AI in their work through the access provided. The source does not name the tools or describe individual use cases.",
-   "tech": "Generative AI; the specific tools or models are not named in the source.",
-   "benefit": "The source does not state a benefit.",
-   "source_label": "Resona forms AI security team\" (Jiji Press, via Nippon.com, 2 June 2026)",
-   "source_url": "https://www.nippon.com/en/news/yjj2026060100684/",
-   "source_url2": "",
-   "status": "Live",
-   "live_date": "",
-   "added": "",
-   "id": "resona-holdings--generative-ai-reaches-about-30-000-group-employees",
-   "theme": "Workforce assistant",
-   "source_type": "Independent reporting",
-   "benefit_kind": "Not stated"
   },
   {
    "bank": "Bank Hapoalim",
