@@ -1,29 +1,29 @@
 # Banking on AI
 
-> A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation (January 2025 – December 2026), classified by business segment, with status (Live / Rolling out / Announced), source type and reported benefit for each of the 321 deployments. Refreshed monthly. Curated by Deepanjan Guha.
+> A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation (January 2025 – December 2026), classified by business segment, with status (Live / Rolling out / Announced), source type and reported benefit for each of the 337 deployments. Refreshed monthly. Curated by Deepanjan Guha.
 
 ## Segments
 
-- [AI in Retail Banking](https://bankingonai.deepanjanguha.work/segment-retail-banking.html): 39 deployments
-- [AI in Private Banking](https://bankingonai.deepanjanguha.work/segment-private-banking.html): 15 deployments
+- [AI in Retail Banking](https://bankingonai.deepanjanguha.work/segment-retail-banking.html): 41 deployments
+- [AI in Private Banking](https://bankingonai.deepanjanguha.work/segment-private-banking.html): 17 deployments
 - [AI in Corporate Banking](https://bankingonai.deepanjanguha.work/segment-corporate-banking.html): 36 deployments
-- [AI in Institutional Banking](https://bankingonai.deepanjanguha.work/segment-institutional-banking.html): 13 deployments
+- [AI in Institutional Banking](https://bankingonai.deepanjanguha.work/segment-institutional-banking.html): 15 deployments
 - [AI in Treasury](https://bankingonai.deepanjanguha.work/segment-treasury.html): 14 deployments
 - [AI in Trade Finance](https://bankingonai.deepanjanguha.work/segment-trade-finance.html): 12 deployments
-- [AI in Payments & Remittances](https://bankingonai.deepanjanguha.work/segment-payments-remittances.html): 25 deployments
-- [AI in Contact Centre](https://bankingonai.deepanjanguha.work/segment-contact-centre.html): 54 deployments
-- [AI in Enterprise-wide](https://bankingonai.deepanjanguha.work/segment-enterprise-wide.html): 113 deployments
+- [AI in Payments & Remittances](https://bankingonai.deepanjanguha.work/segment-payments-remittances.html): 27 deployments
+- [AI in Contact Centre](https://bankingonai.deepanjanguha.work/segment-contact-centre.html): 56 deployments
+- [AI in Enterprise-wide](https://bankingonai.deepanjanguha.work/segment-enterprise-wide.html): 119 deployments
 
 ## Banks
 
-- [JPMorgan Chase](https://bankingonai.deepanjanguha.work/bank-jpmorgan-chase.html): rank #1, USA, 6 AI deployments tracked
+- [JPMorgan Chase](https://bankingonai.deepanjanguha.work/bank-jpmorgan-chase.html): rank #1, USA, 7 AI deployments tracked
 - [China Construction Bank](https://bankingonai.deepanjanguha.work/bank-china-construction-bank.html): rank #2, China, 6 AI deployments tracked
 - [Agricultural Bank of China](https://bankingonai.deepanjanguha.work/bank-agricultural-bank-of-china.html): rank #3, China, 5 AI deployments tracked
 - [Bank of China](https://bankingonai.deepanjanguha.work/bank-bank-of-china.html): rank #4, China, 6 AI deployments tracked
 - [ICBC](https://bankingonai.deepanjanguha.work/bank-icbc.html): rank #5, China, 6 AI deployments tracked
 - [Bank of America](https://bankingonai.deepanjanguha.work/bank-bank-of-america.html): rank #6, USA, 7 AI deployments tracked
 - [HSBC](https://bankingonai.deepanjanguha.work/bank-hsbc.html): rank #7, UK, 7 AI deployments tracked
-- [Morgan Stanley](https://bankingonai.deepanjanguha.work/bank-morgan-stanley.html): rank #8, USA, 5 AI deployments tracked
+- [Morgan Stanley](https://bankingonai.deepanjanguha.work/bank-morgan-stanley.html): rank #8, USA, 7 AI deployments tracked
 - [Royal Bank of Canada](https://bankingonai.deepanjanguha.work/bank-royal-bank-of-canada.html): rank #9, Canada, 6 AI deployments tracked
 - [Wells Fargo](https://bankingonai.deepanjanguha.work/bank-wells-fargo.html): rank #10, USA, 5 AI deployments tracked
 - [Goldman Sachs](https://bankingonai.deepanjanguha.work/bank-goldman-sachs.html): rank #11, USA, 5 AI deployments tracked
@@ -35,9 +35,9 @@
 - [Santander](https://bankingonai.deepanjanguha.work/bank-santander.html): rank #17, Spain, 8 AI deployments tracked
 - [DBS Group](https://bankingonai.deepanjanguha.work/bank-dbs-group.html): rank #18, Singapore, 8 AI deployments tracked
 - [Sumitomo Mitsui Financial Group](https://bankingonai.deepanjanguha.work/bank-sumitomo-mitsui-financial-group.html): rank #19, Japan, 4 AI deployments tracked
-- [HDFC Bank](https://bankingonai.deepanjanguha.work/bank-hdfc-bank.html): rank #20, India, 7 AI deployments tracked
+- [HDFC Bank](https://bankingonai.deepanjanguha.work/bank-hdfc-bank.html): rank #20, India, 8 AI deployments tracked
 - [UBS](https://bankingonai.deepanjanguha.work/bank-ubs.html): rank #21, Switzerland, 4 AI deployments tracked
-- [BBVA](https://bankingonai.deepanjanguha.work/bank-bbva.html): rank #22, Spain, 4 AI deployments tracked
+- [BBVA](https://bankingonai.deepanjanguha.work/bank-bbva.html): rank #22, Spain, 5 AI deployments tracked
 - [ICICI Bank](https://bankingonai.deepanjanguha.work/bank-icici-bank.html): rank #23, India, 3 AI deployments tracked
 - [Bank of Communications](https://bankingonai.deepanjanguha.work/bank-bank-of-communications.html): rank #24, China, 2 AI deployments tracked
 - [UniCredit](https://bankingonai.deepanjanguha.work/bank-unicredit.html): rank #25, Italy, 4 AI deployments tracked
@@ -52,11 +52,11 @@
 - [BNY Mellon](https://bankingonai.deepanjanguha.work/bank-bny-mellon.html): rank #34, USA, 3 AI deployments tracked
 - [Al Rajhi Bank](https://bankingonai.deepanjanguha.work/bank-al-rajhi-bank.html): rank #35, Saudi Arabia, 2 AI deployments tracked
 - [CIBC](https://bankingonai.deepanjanguha.work/bank-cibc.html): rank #36, Canada, 2 AI deployments tracked
-- [OCBC Bank](https://bankingonai.deepanjanguha.work/bank-ocbc-bank.html): rank #37, Singapore, 3 AI deployments tracked
+- [OCBC Bank](https://bankingonai.deepanjanguha.work/bank-ocbc-bank.html): rank #37, Singapore, 5 AI deployments tracked
 - [U.S. Bancorp](https://bankingonai.deepanjanguha.work/bank-u-s-bancorp.html): rank #38, USA, 2 AI deployments tracked
 - [PNC Financial Services](https://bankingonai.deepanjanguha.work/bank-pnc-financial-services.html): rank #39, USA, 2 AI deployments tracked
 - [CaixaBank](https://bankingonai.deepanjanguha.work/bank-caixabank.html): rank #40, Spain, 2 AI deployments tracked
-- [ING](https://bankingonai.deepanjanguha.work/bank-ing.html): rank #41, Netherlands, 3 AI deployments tracked
+- [ING](https://bankingonai.deepanjanguha.work/bank-ing.html): rank #41, Netherlands, 4 AI deployments tracked
 - [Westpac Banking](https://bankingonai.deepanjanguha.work/bank-westpac-banking.html): rank #42, Australia, 3 AI deployments tracked
 - [CITIC Bank](https://bankingonai.deepanjanguha.work/bank-citic-bank.html): rank #43, China, 3 AI deployments tracked
 - [Sberbank](https://bankingonai.deepanjanguha.work/bank-sberbank.html): rank #44, Russia, 2 AI deployments tracked
@@ -64,14 +64,14 @@
 - [National Australia Bank](https://bankingonai.deepanjanguha.work/bank-national-australia-bank.html): rank #46, Australia, 3 AI deployments tracked
 - [Itaú Unibanco](https://bankingonai.deepanjanguha.work/bank-itau-unibanco.html): rank #47, Brazil, 3 AI deployments tracked
 - [Barclays](https://bankingonai.deepanjanguha.work/bank-barclays.html): rank #48, UK, 4 AI deployments tracked
-- [Lloyds Banking Group](https://bankingonai.deepanjanguha.work/bank-lloyds-banking-group.html): rank #49, UK, 4 AI deployments tracked
+- [Lloyds Banking Group](https://bankingonai.deepanjanguha.work/bank-lloyds-banking-group.html): rank #49, UK, 5 AI deployments tracked
 - [Japan Post Bank](https://bankingonai.deepanjanguha.work/bank-japan-post-bank.html): rank #50, Japan, 1 AI deployments tracked
 - [First Abu Dhabi Bank](https://bankingonai.deepanjanguha.work/bank-first-abu-dhabi-bank.html): rank #51, UAE, 4 AI deployments tracked
 - [Industrial Bank](https://bankingonai.deepanjanguha.work/bank-industrial-bank.html): rank #52, China, 1 AI deployments tracked
 - [Bank of China (Hong Kong)](https://bankingonai.deepanjanguha.work/bank-bank-of-china-hong-kong.html): rank #53, Hong Kong, 3 AI deployments tracked
-- [Deutsche Bank](https://bankingonai.deepanjanguha.work/bank-deutsche-bank.html): rank #54, Germany, 5 AI deployments tracked
+- [Deutsche Bank](https://bankingonai.deepanjanguha.work/bank-deutsche-bank.html): rank #54, Germany, 6 AI deployments tracked
 - [NatWest Group](https://bankingonai.deepanjanguha.work/bank-natwest-group.html): rank #55, UK, 5 AI deployments tracked
-- [Emirates NBD](https://bankingonai.deepanjanguha.work/bank-emirates-nbd.html): rank #56, UAE, 2 AI deployments tracked
+- [Emirates NBD](https://bankingonai.deepanjanguha.work/bank-emirates-nbd.html): rank #56, UAE, 4 AI deployments tracked
 - [Nordea Bank](https://bankingonai.deepanjanguha.work/bank-nordea-bank.html): rank #57, Finland, 2 AI deployments tracked
 - [Saudi National Bank](https://bankingonai.deepanjanguha.work/bank-saudi-national-bank.html): rank #58, Saudi Arabia, 1 AI deployments tracked
 - [Truist Financial](https://bankingonai.deepanjanguha.work/bank-truist-financial.html): rank #59, USA, 2 AI deployments tracked
@@ -94,11 +94,11 @@
 - [Abu Dhabi Commercial Bank (ADCB)](https://bankingonai.deepanjanguha.work/bank-abu-dhabi-commercial-bank-adcb.html): rank #76, UAE, 2 AI deployments tracked
 - [SEB (Skandinaviska Enskilda Banken)](https://bankingonai.deepanjanguha.work/bank-seb-skandinaviska-enskilda-banken.html): rank #77, Sweden, 3 AI deployments tracked
 - [Bank Central Asia](https://bankingonai.deepanjanguha.work/bank-bank-central-asia.html): rank #78, Indonesia, 1 AI deployments tracked
-- [KB Financial Group](https://bankingonai.deepanjanguha.work/bank-kb-financial-group.html): rank #79, South Korea, 3 AI deployments tracked
+- [KB Financial Group](https://bankingonai.deepanjanguha.work/bank-kb-financial-group.html): rank #79, South Korea, 4 AI deployments tracked
 - [Bank of Jiangsu](https://bankingonai.deepanjanguha.work/bank-bank-of-jiangsu.html): rank #80, China, 2 AI deployments tracked
 - [Ping An Bank](https://bankingonai.deepanjanguha.work/bank-ping-an-bank.html): rank #81, China, 2 AI deployments tracked
 - [Banco Santander Brasil](https://bankingonai.deepanjanguha.work/bank-banco-santander-brasil.html): rank #82, Brazil, 3 AI deployments tracked
-- [BTG Pactual](https://bankingonai.deepanjanguha.work/bank-btg-pactual.html): rank #83, Brazil, 3 AI deployments tracked
+- [BTG Pactual](https://bankingonai.deepanjanguha.work/bank-btg-pactual.html): rank #83, Brazil, 4 AI deployments tracked
 - [Banca Monte dei Paschi di Siena](https://bankingonai.deepanjanguha.work/bank-banca-monte-dei-paschi-di-siena.html): rank #84, Italy, 2 AI deployments tracked
 - [Bank of Ningbo](https://bankingonai.deepanjanguha.work/bank-bank-of-ningbo.html): rank #85, China, 2 AI deployments tracked
 - [ABN AMRO](https://bankingonai.deepanjanguha.work/bank-abn-amro.html): rank #86, Netherlands, 4 AI deployments tracked
@@ -113,7 +113,7 @@
 - [FirstRand](https://bankingonai.deepanjanguha.work/bank-firstrand.html): rank #95, South Africa, 2 AI deployments tracked
 - [OTP Bank](https://bankingonai.deepanjanguha.work/bank-otp-bank.html): rank #96, Hungary, 2 AI deployments tracked
 - [Resona Holdings](https://bankingonai.deepanjanguha.work/bank-resona-holdings.html): rank #97, Japan, 1 AI deployments tracked
-- [Credicorp](https://bankingonai.deepanjanguha.work/bank-credicorp.html): rank #98, Bermuda, 0 AI deployments tracked
+- [Credicorp](https://bankingonai.deepanjanguha.work/bank-credicorp.html): rank #98, Bermuda, 2 AI deployments tracked
 - [Bank Hapoalim](https://bankingonai.deepanjanguha.work/bank-bank-hapoalim.html): rank #99, Israel, 1 AI deployments tracked
 - [BPER Banca](https://bankingonai.deepanjanguha.work/bank-bper-banca.html): rank #100, Italy, 1 AI deployments tracked
 
