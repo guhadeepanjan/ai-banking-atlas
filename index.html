@@ -23,7 +23,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Banking on AI","url":"https://bankingonai.deepanjanguha.work/","description":"AI, machine learning and agentic AI deployments at the world's top 100 banks by market value, organised by business segment, in plain language, with the source for every claim.","author":{"@type":"Person","name":"Deepanjan Guha"}},
-{"@type":"Dataset","name":"Banking on AI — AI deployments at the world's top 100 banks","description":"A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation, classified by business segment with status, source type and reported benefit for each deployment.","url":"https://bankingonai.deepanjanguha.work/","creator":{"@type":"Person","name":"Deepanjan Guha"},"dateModified":"2026-12-25","keywords":"AI in banking, agentic AI, machine learning, top 100 banks, bank AI deployments, generative AI banking"}
+{"@type":"Dataset","name":"Banking on AI — AI deployments at the world's top 100 banks","description":"A curated, fully sourced record of AI, machine learning and agentic AI deployments at the world's top 100 pure banks by market capitalisation, classified by business segment with status, source type and reported benefit for each deployment.","url":"https://bankingonai.deepanjanguha.work/","creator":{"@type":"Person","name":"Deepanjan Guha"},"dateModified":"2026-12-26","keywords":"AI in banking, agentic AI, machine learning, top 100 banks, bank AI deployments, generative AI banking"}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -434,6 +434,15 @@ footer.site a{color:var(--green-dark);text-decoration:none;font-weight:700}foote
   body.about-open .controls,body.about-open #viewArea,body.about-open .hero{display:none}
   body.about-open .bankindex,body.about-open footer.site{display:block}
   body.about-open main.wrap{overflow-y:auto}
+  /* Reading fix (26 Dec 2026, Deepanjan's complaint): the app shell pinned the
+     header AND the full controls panel, leaving only a small internal scroll
+     window, so most of a phone screen was fixed chrome and the stories were
+     squeezed into the rest. Now the whole page scrolls naturally and only the
+     slim sticky site header (56px) stays fixed; the controls scroll away. */
+  html,body{height:auto}
+  body{display:block;overflow:visible}
+  main.wrap{display:block;overflow:visible;min-height:0}
+  #viewArea{flex:none;min-height:0;overflow:visible}
 }
 @media (min-width:861px){
   main.wrap{display:flex;flex-direction:column}
@@ -960,7 +969,11 @@ function focusViewTop(){
      area's own top edge — a fixed point that late layout changes inside the
      view (logo load, font swap, card animations) cannot move — and off-target
      settle corrections re-assert it after rendering settles. */
-  const mobile = window.matchMedia && window.matchMedia('(max-width: 860px)').matches;
+  /* The view area is the scroller only where CSS makes it one (desktop app
+     layouts); where the page itself scrolls (mobile since the 26 Dec 2026
+     reading fix), the window is the scroller. Decide from the computed style
+     so both layouts anchor correctly. */
+  const mobile = getComputedStyle(area).overflowY === 'auto';
   /* On desktop the sticky site header overlays the top of the viewport, so
      the view area's top must land just BELOW it, not at viewport 0. */
   const headerH = mobile ? 0 : ((document.querySelector('header.site') || {}).offsetHeight || 0);
@@ -1095,11 +1108,11 @@ function closeDep(){
   }
   document.body.style.overflow = '';
   currentStory = null;
-  if (window.matchMedia && window.matchMedia('(max-width: 860px)').matches) {
+  if (getComputedStyle(area).overflowY === 'auto') {
     area.scrollTop = savedAreaScroll;
-    if ((window.scrollY || 0) !== savedWinScroll) window.scrollTo(0, savedWinScroll);
     requestAnimationFrame(() => { area.scrollTop = savedAreaScroll; });
   }
+  if ((window.scrollY || 0) !== savedWinScroll) window.scrollTo(0, savedWinScroll);
   const p = routeParams();
   if (p.story !== undefined) { delete p.story; setRoute(p); }
 }
